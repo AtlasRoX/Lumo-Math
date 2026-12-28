@@ -1,0 +1,10 @@
+{
+  "seed": 20260922,
+  "latex": "first-class",
+  "formal_language": "Lean4-style",
+  "compiler_verified": false,
+  "external_problem_corpus": false,
+  "protected_attributes": false,
+  "political_content": false,
+  "culture_dependent_assumptions": false
+}

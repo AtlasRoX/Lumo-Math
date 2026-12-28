@@ -1,0 +1,25 @@
+{
+  "name": "Formal Mathematics & Proof Reasoning with Native LaTeX I/O",
+  "version": "1.0.0",
+  "seed": 20260922,
+  "total_rows": 1500000,
+  "goal": "Train a model to translate between natural mathematical language, LaTeX, and formal theorem statements; construct structured proofs; detect proof errors; repair proofs; and prepare outputs for machine verification.",
+  "representations": [
+    "natural language",
+    "LaTeX",
+    "Lean 4 statement",
+    "informal proof steps",
+    "Lean 4 proof sketch"
+  ],
+  "special_suites": [
+    "depth_extrapolation",
+    "concept_composition",
+    "latex_stress",
+    "counterexample",
+    "proof_repair"
+  ],
+  "limitations": [
+    "Synthetic formal statements in this release are not claimed to have been compiled by Lean. A downstream Lean 4 compiler-verification pass is required before treating formal proofs as machine-certified.",
+    "No dataset can honestly guarantee perfect calibration or zero bias; the package uses neutral mathematical contexts, explicit audits and held-out splits."
+  ]
+}

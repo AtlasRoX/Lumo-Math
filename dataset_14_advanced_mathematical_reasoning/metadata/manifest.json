@@ -1,0 +1,89 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 511,
+      "sha256": "38254fb33beb005d21608e57f6eaa26dec55b08b7b34e95d705a72923135d987"
+    },
+    {
+      "path": "audit/audit_dataset.py",
+      "bytes": 237,
+      "sha256": "436d7286c5cd30bdd830188f2a8d929e7af40838ac859f13b60f0ae91b44f17b"
+    },
+    {
+      "path": "data/d14_adversarial.jsonl.gz",
+      "bytes": 1548352,
+      "sha256": "8d6a7c3a6d46ff7f7eda8e730aa677146005e884320606bee1d2c2cf0b453ab1"
+    },
+    {
+      "path": "data/d14_concept_composition.jsonl.gz",
+      "bytes": 2072826,
+      "sha256": "0c1b7880c733f38e0a1c5c4f96a8ee327bd3720cbf2a73f699d0cd7eb37b190e"
+    },
+    {
+      "path": "data/d14_depth_generalization.jsonl.gz",
+      "bytes": 2077002,
+      "sha256": "0e3206bd3c9c4ece6131dbc8a847528875819a4b8bba3d9314b8f09f1bf66bc3"
+    },
+    {
+      "path": "data/d14_error_correction.jsonl.gz",
+      "bytes": 1546614,
+      "sha256": "84b813fc70864685c99f448282c6785de40d8e2e95779cbc4c09ff6c227134c1"
+    },
+    {
+      "path": "data/d14_test.jsonl.gz",
+      "bytes": 3063775,
+      "sha256": "68ea986485ef8a1dd138a24b01f911dfbd500e507ada8a25db9b866cfdfdec27"
+    },
+    {
+      "path": "data/d14_train.jsonl.gz",
+      "bytes": 26504942,
+      "sha256": "58f196df4d09ddd7f86c46d60427d604cb46952a1d09a1380edf01b700a96a85"
+    },
+    {
+      "path": "data/d14_uncertainty.jsonl.gz",
+      "bytes": 1033559,
+      "sha256": "760c92561ddcc46ef98c751c0c40c641899b6e24959f1dcd2aa8a36b8c860864"
+    },
+    {
+      "path": "data/d14_validation.jsonl.gz",
+      "bytes": 3088172,
+      "sha256": "6b997969a2f46624d2d413d950b1bcb1be4b8911ef09540462ffb14d64d0bc80"
+    },
+    {
+      "path": "data/train.jsonl.gz",
+      "bytes": 82363454,
+      "sha256": "489f1d201daf95192d97bcad92bb3f7c13b6a3aa991cf0ef9bc8939dde66c796"
+    },
+    {
+      "path": "generator/generate_dataset.py",
+      "bytes": 28,
+      "sha256": "e8553aad08f1483c4b2bd2e5ec4f411637d1e913b25382a708cd77f9ac2fc9d3"
+    },
+    {
+      "path": "metadata/dataset_card.json",
+      "bytes": 359,
+      "sha256": "fd78cf94debef5b6d7b044680331b7463783a44fe23b01d5b970d967065268e0"
+    },
+    {
+      "path": "metadata/research_basis.json",
+      "bytes": 360,
+      "sha256": "d243300136fc004786558dabbbbd92c246584d042440b5042acb7c52eb2701cc"
+    },
+    {
+      "path": "metadata/split_policy.json",
+      "bytes": 407,
+      "sha256": "d15da17864e5f55bd21744018946a13fb4382d0ced0a27584c28ccab8b7de03e"
+    },
+    {
+      "path": "reports/audit_report.json",
+      "bytes": 409,
+      "sha256": "5675edb3aaf9e404a8397c17f675fd1827661352c137ac993e2ced113db3edd4"
+    },
+    {
+      "path": "verifier/verify_dataset.py",
+      "bytes": 237,
+      "sha256": "436d7286c5cd30bdd830188f2a8d929e7af40838ac859f13b60f0ae91b44f17b"
+    }
+  ]
+}

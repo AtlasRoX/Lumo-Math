@@ -1,0 +1,82 @@
+{
+  "README.md": {
+    "sha256": "ef4b5aafc3de5470745a32e741ea11543e28eaea04a797e58abe3f1f8d3e61f3",
+    "bytes": 1080
+  },
+  "audit/audit_dataset.py": {
+    "sha256": "2760365210a3c641210ab4b2079392e4b9d55c73e32e543c0b5c5d2d0a4d9b6b",
+    "bytes": 31
+  },
+  "data/concept_composition.jsonl.gz": {
+    "sha256": "d0a355bc7e53798307ea0da9d867970e93a87d81e242e1c32f277a297f6fad8f",
+    "bytes": 6270435
+  },
+  "data/depth_extrapolation.jsonl.gz": {
+    "sha256": "1cd1dd1b3adf499a05a32829f763f18cd95ff81927c37961300201ef3b1be572",
+    "bytes": 6123358
+  },
+  "data/error_correction.jsonl.gz": {
+    "sha256": "f5aa71f8be48d6daf779f86c65ae05218371bc57c2255fb9ebe4a85d7f374146",
+    "bytes": 5690527
+  },
+  "data/latex_stress.jsonl.gz": {
+    "sha256": "38e9021318723887bb5f4932c53eb960e8dfbf805009ce94958ae7fe32409d33",
+    "bytes": 5502162
+  },
+  "data/test.jsonl.gz": {
+    "sha256": "972261d07c569d512b3f15f86433684e73c5d35ac474cb505cdfcd7bfe0e988d",
+    "bytes": 7874768
+  },
+  "data/train.jsonl.gz": {
+    "sha256": "76e84551b2ef7606353d172990ce93e85750967760664b3beb445690a0475184",
+    "bytes": 78884868
+  },
+  "data/unit_dimension.jsonl.gz": {
+    "sha256": "5e3bd7f702c93f83d9f38b7fd9f7c2984769028e17cb4525214c4cebc6500043",
+    "bytes": 4053525
+  },
+  "data/validation.jsonl.gz": {
+    "sha256": "88d16c92369291271ed6cca1e62f9aa09da7b9d7173ff11bcde1fb9f4786c50a",
+    "bytes": 7923224
+  },
+  "examples/examples.json": {
+    "sha256": "ac07a6e58b833409ab1ab69619b706681e9a7d19dfb69ad5b2649c49eb37b425",
+    "bytes": 6891
+  },
+  "generator/generate_dataset.py": {
+    "sha256": "ecbfe6fe9611b04ece10c0598c9404fe1cb9ee47ab56b544b4c5fa2e0ba94c4c",
+    "bytes": 56
+  },
+  "metadata/dataset_card.json": {
+    "sha256": "a9a12004a3ab56f47fb0fdcd9de697b8dec17f797b7b195a4a432ca165311b8c",
+    "bytes": 763
+  },
+  "metadata/generation_config.json": {
+    "sha256": "9339ee4f21c0f578ae545be954323d15a1f99f5471f14eb0e87ea499fe46ed08",
+    "bytes": 183
+  },
+  "metadata/manifest.json": {
+    "sha256": "2876c0c32702dc4198d0896fde65b7308d6b2ef860e2dbf7ea99393f2bb1cd4f",
+    "bytes": 2505
+  },
+  "metadata/research_basis.json": {
+    "sha256": "8cd44bd53f6e281cac1a6efdb046effee9bca405a80aa3481ea739d18f04a51f",
+    "bytes": 759
+  },
+  "metadata/split_policy.json": {
+    "sha256": "804666d37e5991b8f1757201d77ea3cfa6d6a2ac1843fc5d64764624718b7000",
+    "bytes": 209
+  },
+  "notebooks/dataset_11_colab.ipynb": {
+    "sha256": "abf67851012336371f7de4d18cdcc133d45036d58136b9bfddafea7a960fe2e1",
+    "bytes": 597
+  },
+  "reports/audit_report.json": {
+    "sha256": "9f052cbc2071d3c6ed494cf9a30a0b19ec8854ea90094343bb9fc9dfb3c38f17",
+    "bytes": 656
+  },
+  "verifier/verify_dataset.py": {
+    "sha256": "2d6717b3e9725b3cf7ece4c2da56d7f6193df1c6dd15e10f940138cf642e6548",
+    "bytes": 77
+  }
+}

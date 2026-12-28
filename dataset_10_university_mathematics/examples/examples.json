@@ -1,0 +1,143 @@
+[
+  {
+    "id": "d10_train_00000000",
+    "task": "university_math",
+    "split": "train",
+    "domain": "abstract_algebra",
+    "difficulty": 4,
+    "input": {
+      "natural_language": "Find the order of the indicated element in a cyclic group.",
+      "latex": "G=\\langle g\\rangle,\\ |G|=12,\\quad \\operatorname{ord}(g^{9})=?"
+    },
+    "solution": {
+      "steps": [
+        "\\operatorname{ord}(g^k)=\\frac{n}{\\gcd(n,k)}",
+        "=\\frac{12}{\\gcd(12,9)}=4"
+      ],
+      "final_answer": "4",
+      "latex": "\\\\begin{aligned} \\\\text{Step-by-step derivation}\\\\end{aligned}"
+    },
+    "verification": {
+      "method": "deterministic_exact_or_structural",
+      "status": "pass"
+    },
+    "bias_profile": "neutral"
+  },
+  {
+    "id": "d10_concept_composition_00000000",
+    "task": "university_math",
+    "split": "concept_composition",
+    "domain": "calculus",
+    "difficulty": 9,
+    "input": {
+      "natural_language": "Differentiate f(x)=7x^7 and evaluate f'(-5).",
+      "latex": "f(x)=7x^{7},\\quad f'(-5)=?"
+    },
+    "solution": {
+      "steps": [
+        "f'(x)=49x^{6}",
+        "f'(-5)=49(-5)^{6}=765625"
+      ],
+      "final_answer": "765625",
+      "latex": "\\boxed{765625}"
+    },
+    "verification": {
+      "method": "symbolic",
+      "status": "constructed_exact"
+    },
+    "bias_profile": "neutral"
+  },
+  {
+    "id": "d10_latex_stress_00000000",
+    "task": "university_math",
+    "split": "latex_stress",
+    "domain": "numerical_methods",
+    "difficulty": 8,
+    "input": {
+      "natural_language": "Compute one Newton iteration for f(x)=x^2-a.",
+      "latex": "f(x)=x^2-32,\\quad x_0=10",
+      "format_instruction": "Return a rigorous step-by-step solution in LaTeX."
+    },
+    "solution": {
+      "steps": [
+        "x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}",
+        "x_1=10-\\frac{68}{20}=6.6"
+      ],
+      "final_answer": "6.6",
+      "latex": "\\\\begin{aligned} \\\\text{Solution:}\\\\quad \\\\end{aligned}"
+    },
+    "verification": {
+      "method": "deterministic_construction",
+      "status": "pass"
+    },
+    "bias_profile": "neutral"
+  },
+  {
+    "id": "d10_adversarial_00000000",
+    "task": "university_math",
+    "split": "adversarial",
+    "domain": "real_analysis",
+    "difficulty": 8,
+    "input": {
+      "natural_language": "Determine the limit of the sequence. The stated color of a page and the weekday are irrelevant.",
+      "latex": "a_n=\\left(1/3\\right)^n"
+    },
+    "solution": {
+      "steps": [
+        "Since \\(|r|<1\\), powers of \\(r\\) converge to \\(0\\).",
+        "\\lim_{n\\to\\infty}a_n=0"
+      ],
+      "final_answer": "0",
+      "latex": "\\\\begin{aligned} \\\\text{Step-by-step derivation}\\\\end{aligned}"
+    },
+    "verification": {
+      "method": "deterministic_exact_or_structural",
+      "status": "pass"
+    },
+    "bias_profile": "neutral",
+    "adversarial_type": "irrelevant_information"
+  },
+  {
+    "id": "d10_error_correction_00000000",
+    "task": "university_math",
+    "split": "error_correction",
+    "domain": "probability_statistics",
+    "difficulty": 6,
+    "input": {
+      "natural_language": "Compute the probability of a favorable outcome.",
+      "latex": "\\frac{18}{26}"
+    },
+    "solution": {
+      "steps": [
+        "P=\\frac{18}{26}",
+        "P=\\frac{9}{13}"
+      ],
+      "final_answer": "\\frac{9}{13}",
+      "latex": "\\\\begin{aligned} \\\\text{Step-by-step derivation}\\\\end{aligned}"
+    },
+    "verification": {
+      "method": "deterministic_exact_or_structural",
+      "status": "pass"
+    },
+    "bias_profile": "neutral",
+    "flawed_solution": {
+      "steps": [
+        "P=\\frac{18}{26}",
+        "P=\\frac{9}{13} [INTENTIONAL ERROR]"
+      ],
+      "step_labels": [
+        "correct",
+        "incorrect"
+      ],
+      "first_error_index": 1,
+      "error_type": "localized_derivation_corruption"
+    },
+    "correction": {
+      "correct_steps": [
+        "P=\\frac{18}{26}",
+        "P=\\frac{9}{13}"
+      ],
+      "final_answer": "\\frac{9}{13}"
+    }
+  }
+]

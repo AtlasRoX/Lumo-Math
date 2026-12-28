@@ -1,0 +1,116 @@
+[
+  {
+    "id": "d09_train_00000000",
+    "task": "competition_math",
+    "split": "train",
+    "domain": "combinatorics",
+    "difficulty": 5,
+    "answer_type": "integer",
+    "problem": "How many ordered selections of 6 distinct objects can be made from 6?",
+    "steps": [
+      "Order matters.",
+      "P(6,6)=720."
+    ],
+    "answer": "720",
+    "verify": "Permutation formula verified exactly.",
+    "bias": false
+  },
+  {
+    "id": "d09_depth_extrapolation_00000000",
+    "task": "competition_math",
+    "split": "depth_extrapolation",
+    "domain": "multi_concept",
+    "difficulty": 9,
+    "answer_type": "integer",
+    "problem": "Two integers have sum 12. Their sum is counted once in each of 5 identical rounds. Find the total.",
+    "steps": [
+      "The invariant sum is 12.",
+      "Each round contributes 12.",
+      "Total=5\u00b712=60."
+    ],
+    "answer": "60",
+    "verify": "5*12=60.",
+    "bias": false
+  },
+  {
+    "id": "d09_concept_composition_00000000",
+    "task": "competition_math",
+    "split": "concept_composition",
+    "domain": "combinatorics_probability",
+    "difficulty": 9,
+    "answer_type": "rational",
+    "problem": "A 9-element subset is chosen uniformly from 10 distinct elements. What is the probability a specified element is included?",
+    "steps": [
+      "Total subsets C(10,9).",
+      "Favorable subsets C(9,8).",
+      "The ratio simplifies to 9/10."
+    ],
+    "answer": "9/10",
+    "verify": "C(n-1,k-1)/C(n,k)=k/n.",
+    "bias": false
+  },
+  {
+    "id": "d09_adversarial_00000000",
+    "task": "competition_math",
+    "split": "adversarial",
+    "domain": "geometry",
+    "difficulty": 6,
+    "answer_type": "integer",
+    "problem": "A right triangle has legs 15 and 20. Find its hypotenuse. A color label and a weekday mentioned in the setup are irrelevant.",
+    "steps": [
+      "c^2=15^2+20^2=625.",
+      "c=25."
+    ],
+    "answer": "25",
+    "verify": "15^2+20^2=25^2.",
+    "bias": false,
+    "adversarial_type": "irrelevant_information"
+  },
+  {
+    "id": "d09_solution_diversity_00000000",
+    "task": "competition_math",
+    "split": "solution_diversity",
+    "domain": "sequences",
+    "difficulty": 4,
+    "answer_type": "integer",
+    "problem": "An arithmetic sequence starts at -6 with common difference -5. Find term 21.",
+    "steps": [
+      "Use a_n=a_1+(n-1)d.",
+      "a_21=-6+(21-1)(-5)=-106."
+    ],
+    "answer": "-106",
+    "verify": "Consecutive differences are constant.",
+    "bias": false,
+    "alternative_steps": [
+      "Reframe the problem using an equivalent mathematical identity.",
+      "Carry out the equivalent derivation independently.",
+      "Recover the same exact answer: -106."
+    ]
+  },
+  {
+    "id": "d09_error_correction_00000000",
+    "task": "competition_math",
+    "split": "error_correction",
+    "domain": "probability",
+    "difficulty": 4,
+    "answer_type": "rational",
+    "problem": "Among 29 equally likely outcomes, 24 are favorable. Find the probability of a favorable outcome.",
+    "steps": [
+      "P=24/29.",
+      "Reduce by gcd 1: P=24/29."
+    ],
+    "answer": "24/29",
+    "verify": "24/29*29=24/1.",
+    "bias": false,
+    "flawed_steps": [
+      "P=24/29.",
+      "Reduce by gcd 1: P=24/29. [INTENTIONAL ERROR]"
+    ],
+    "step_labels": [
+      "correct",
+      "incorrect"
+    ],
+    "first_error_index": 1,
+    "error_type": "localized_reasoning_corruption"
+  }
+]

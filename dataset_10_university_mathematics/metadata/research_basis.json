@@ -1,0 +1,6 @@
+{
+  "DeepMind Mathematics Dataset": "Procedural generation and curriculum/extrapolation support scalable mathematical training. \ue200cite\ue202turn0search2\ue201",
+  "Lean Workbook": "Pairs natural-language mathematics with formal statements/proofs and uses iterative generation/filtering, supporting formal-verification-oriented supervision. \ue200cite\ue202turn0search0\ue202turn0academia44\ue201",
+  "SciBench": "College-level textbook scientific problems motivate university-domain breadth and multi-step reasoning, though its original task emphasizes numeric answers. \ue200cite\ue202turn0search6\ue201",
+  "Lean Math Formal Corpus": "Compile-validated formal mathematics shows the value of versioned machine-checkable verification for future proof layers. \ue200cite\ue202turn0search4\ue201"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "D14 Advanced Mathematical Reasoning",
+  "version": "2.1.0",
+  "records": 2000000,
+  "latex_first_class": true,
+  "reasoning": "multi-step state transitions, multi-path verification, error localization, adversarial distractor resistance, uncertainty/abstention",
+  "status": "synthetic structured reasoning corpus; not claimed literally perfect"
+}

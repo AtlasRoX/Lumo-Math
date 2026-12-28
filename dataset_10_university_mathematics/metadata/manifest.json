@@ -1,0 +1,74 @@
+{
+  "README.md": {
+    "sha256": "6cd31487a8d6397247cb953226d38013e622565924af3957c738aaf1c17ec113",
+    "bytes": 1797
+  },
+  "audit/audit_dataset.py": {
+    "sha256": "e91c1e06da25184d0888c63e552f1b42d7c12b7290a79068c257d18bd0c6a2da",
+    "bytes": 34
+  },
+  "data/adversarial.jsonl.gz": {
+    "sha256": "19628ff46ee465d1e210426714da17d8b797f1bce409362ed677d759b8167546",
+    "bytes": 2292677
+  },
+  "data/concept_composition.jsonl.gz": {
+    "sha256": "d14fc2e9fcdff7bbe5c919480b7ad24bd2bb8e5e61f9b57e686688a22d901c95",
+    "bytes": 2677699
+  },
+  "data/depth_extrapolation.jsonl.gz": {
+    "sha256": "5fd512f77b303a107c9d46191f56df505064a0a32da954e4d4e1702c402edba4",
+    "bytes": 3468693
+  },
+  "data/error_correction.jsonl.gz": {
+    "sha256": "8ee50f8bc6615787069c2318962737154a0590a97147f06e3571a9cd53c82e39",
+    "bytes": 3784603
+  },
+  "data/latex_stress.jsonl.gz": {
+    "sha256": "7140d89b857e215573ed69e21df76fb1cd353fabe5a98deca55c94d6c9e5bfac",
+    "bytes": 2227309
+  },
+  "data/test.jsonl.gz": {
+    "sha256": "19a29bf0cdf408ada8cadcaa38a6f10d5ba356fb5b09fa0d1d6674f8fc1e917d",
+    "bytes": 4513991
+  },
+  "data/train.jsonl.gz": {
+    "sha256": "acd35b188c207caf69395a85663022508e70d8912033d1c235e6913bf7abc66a",
+    "bytes": 45212689
+  },
+  "data/validation.jsonl.gz": {
+    "sha256": "3f652e88bf8121934adf6a950ad77fe5f1406b0ad3469c2c5bbd306fa5a5e82a",
+    "bytes": 4561225
+  },
+  "examples/examples.json": {
+    "sha256": "58c3e58293a5a9d28f2c7b16c5ae89511db7592670775e246cc1a92ae9b77900",
+    "bytes": 4018
+  },
+  "generator/generate_dataset.py": {
+    "sha256": "4352cc519a07e884e7b190ae335139a0e73209dbfe8ca8cdf38b7d20cc6a1a5f",
+    "bytes": 57
+  },
+  "metadata/dataset_card.json": {
+    "sha256": "5a8f90e17c31a8eabd10fe75be62c19ca7ca1a3f42cd8d013c5433ebaa47a137",
+    "bytes": 1334
+  },
+  "metadata/generation_config.json": {
+    "sha256": "7c8cd3ebbc4af8661b81bc78adfc1716f30d8ea775054ad1d846fc48d90ca5e0",
+    "bytes": 212
+  },
+  "metadata/research_basis.json": {
+    "sha256": "474e9f562ddb2b6d2949dba695611998f7f31a89d3087d01a74b9666c4268a00",
+    "bytes": 800
+  },
+  "metadata/split_policy.json": {
+    "sha256": "a5f8fc900cfc078f020f41c4b06b7fabb696fdfc5288a9d56aad3a1f59b9b786",
+    "bytes": 206
+  },
+  "reports/audit_report.json": {
+    "sha256": "e4ebe18bc67de0e323c9e64798ce614d5e39dc3a9d3a01125a85d1c8ae200940",
+    "bytes": 650
+  },
+  "verifier/verify_dataset.py": {
+    "sha256": "04c39873c84f2d19dea3cc861604e6fdfca22ee956cb31141bae0f62c8f302fd",
+    "bytes": 105
+  }
+}

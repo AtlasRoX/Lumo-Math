@@ -1,0 +1,11 @@
+{
+  "name": "D13 Proof-Verified Mathematics + Native LaTeX I/O",
+  "version": "1.0.0",
+  "total_records": 1500000,
+  "seed": 20260922,
+  "latex_first_class": true,
+  "formal_language": "Lean 4",
+  "target_environment": "Lean 4.30.0 + pinned Mathlib",
+  "release_status": "CERTIFICATION_READY_NOT_CERTIFIED",
+  "critical_caveat": "Lean/Lake is unavailable in this build environment; compiler certification is not claimed."
+}

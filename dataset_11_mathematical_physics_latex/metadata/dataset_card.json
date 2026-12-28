@@ -1,0 +1,32 @@
+{
+  "name": "Mathematical Physics Reasoning with Native LaTeX I/O",
+  "version": "1.0.0",
+  "seed": 20260922,
+  "total_rows": 1500000,
+  "latex_first_class": true,
+  "coverage": [
+    "mechanics",
+    "thermodynamics",
+    "electromagnetism",
+    "waves_optics",
+    "relativity",
+    "quantum_physics",
+    "fluid_mechanics",
+    "mathematical_physics"
+  ],
+  "input_modes": [
+    "natural_language",
+    "LaTeX",
+    "mixed"
+  ],
+  "output_modes": [
+    "structured_steps",
+    "units",
+    "verification",
+    "LaTeX_solution"
+  ],
+  "limitations": [
+    "Synthetic data cannot guarantee novel physical insight.",
+    "No dataset can honestly guarantee perfect calibration or zero bias; neutral-domain controls and deterministic audits are used instead."
+  ]
+}

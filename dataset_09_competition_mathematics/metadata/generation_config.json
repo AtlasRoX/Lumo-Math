@@ -1,0 +1,8 @@
+{
+  "seed": 20260922,
+  "generator": "procedural deterministic",
+  "answer_construction": "exact",
+  "external_problem_corpus": false,
+  "protected_attributes": false,
+  "political_content": false
+}

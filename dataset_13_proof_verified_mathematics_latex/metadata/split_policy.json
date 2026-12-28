@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "train": 1000000,
+    "validation": 100000,
+    "test": 100000,
+    "depth_extrapolation": 75000,
+    "concept_composition": 75000,
+    "latex_stress": 50000,
+    "proof_repair": 50000,
+    "counterexample": 50000
+  },
+  "anti_contamination": [
+    "procedural IDs",
+    "held-out structural splits",
+    "no test proof augmentation"
+  ],
+  "note": "Random splits can overestimate theorem-proving performance."
+}

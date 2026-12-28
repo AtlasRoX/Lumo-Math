@@ -1,0 +1,6 @@
+{
+  "MATH": "12,500 challenging competition mathematics problems with full step-by-step solutions; motivates challenging reasoning supervision.",
+  "DeepMind Mathematics Dataset": "Procedural generation and curriculum/difficulty splits support scalable math training and extrapolation.",
+  "Lean Workbook": "Contest-level natural-language/formal pairs and proof-search data show the value of formal verification for mathematical supervision.",
+  "AIME": "Competition evaluation uses exact integer answers, making it useful as a strict held-out style of evaluation."
+}

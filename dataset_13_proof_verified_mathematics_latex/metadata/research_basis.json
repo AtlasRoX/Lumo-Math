@@ -1,0 +1,6 @@
+{
+  "miniF2F": "Formal Olympiad/high-school/undergraduate benchmark with held-out evaluation and informal/formal alignment.",
+  "DeepMind_miniF2F": "Lean 4 port with corrected formalizations and known false statements removed.",
+  "LeanDojo": "Large theorem/proof/tactic/premise extraction and challenging splits.",
+  "Lean_4_30": "Current reproducible compiler target."
+}

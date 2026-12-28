@@ -1,0 +1,74 @@
+{
+  "README.md": {
+    "sha256": "351c1f4b6b6f0f9143c025fce56f25fb392132e3f54e990af51b3ffe7dd86fc1",
+    "bytes": 1563
+  },
+  "audit/audit_dataset.py": {
+    "sha256": "a9b425a7dba20109663b51a04b66242a8796bc3cde5eaaf3c38c60c8687d0c89",
+    "bytes": 57
+  },
+  "data/adversarial.jsonl.gz": {
+    "sha256": "b18491f7254a1b12ab9806b1c1f8a8e56ea6a74209c1a239286bff6490f850f8",
+    "bytes": 2084378
+  },
+  "data/concept_composition.jsonl.gz": {
+    "sha256": "4e6ab51d315698899834b2d69580b1d346df2cec190ca94d3c0162e12d872fff",
+    "bytes": 1627695
+  },
+  "data/depth_extrapolation.jsonl.gz": {
+    "sha256": "2cfbdeaeadf92fe087132eff963b4cbec481440e89e60a88fd23778172f00717",
+    "bytes": 2077361
+  },
+  "data/error_correction.jsonl.gz": {
+    "sha256": "7782c415dbd76419f971d5c03eefd0093d3e82a45da54139c1f971dbf7d32592",
+    "bytes": 2547517
+  },
+  "data/solution_diversity.jsonl.gz": {
+    "sha256": "d06396fb819275e40f2adb8d7392541c27c1055219372e2e09b2a4ac024ea071",
+    "bytes": 2369352
+  },
+  "data/test.jsonl.gz": {
+    "sha256": "ccb878a96aea2c0a199360c84019326f26140001cf39663107ffbca44df6dc3c",
+    "bytes": 3867021
+  },
+  "data/train.jsonl.gz": {
+    "sha256": "d1b874126ecb4d96d0fc98d70d8aaa51974cc05b8668ce95d87d86fad71033f8",
+    "bytes": 38679741
+  },
+  "data/validation.jsonl.gz": {
+    "sha256": "dadeb763d8e569c5c520dd7133e3ddb6da8c4e4d0ecd5747067264924fb4bbdf",
+    "bytes": 3885634
+  },
+  "examples/examples.json": {
+    "sha256": "eca94af90b699fe4b1dc3abccb9371bc3c2e48a6e673d901d854f8885cd6c2bd",
+    "bytes": 3399
+  },
+  "generator/generate_dataset.py": {
+    "sha256": "2fc1c1b75a6257214f370f027e53289f9a47e356f2f3d45d75bcdc42ab09c375",
+    "bytes": 50
+  },
+  "metadata/dataset_card.json": {
+    "sha256": "15dbd988ca97b4593ebbf9dc4934e25726eda9ca1e7e50611321ec9a1c6f1dd7",
+    "bytes": 1005
+  },
+  "metadata/generation_config.json": {
+    "sha256": "27b789cf33caad649febb92f1bd2084f974f2f33b972e3b806e550605c75378d",
+    "bytes": 198
+  },
+  "metadata/research_basis.json": {
+    "sha256": "5d438a5234c6f088ffb44c2186e6c94c5057af966e9a856f0c13f2e7d1aeb4ac",
+    "bytes": 567
+  },
+  "metadata/split_policy.json": {
+    "sha256": "f900ff8db197ae1fc5a09e84005506c7ff8352624571836e830cb56e401c3da9",
+    "bytes": 212
+  },
+  "reports/audit_report.json": {
+    "sha256": "dc0914ef3d61cc6ba7030c15db46bf5e7c81817a2a2708e60daf61e92728421a",
+    "bytes": 635
+  },
+  "verifier/verify_dataset.py": {
+    "sha256": "aad7adf689870875d569664457d8a8b3c0101b42512438d8651c49eb383426f0",
+    "bytes": 54
+  }
+}

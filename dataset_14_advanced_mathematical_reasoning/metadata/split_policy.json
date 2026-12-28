@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "train": 1300000,
+    "validation": 150000,
+    "test": 150000,
+    "depth_generalization": 100000,
+    "concept_composition": 100000,
+    "adversarial": 75000,
+    "error_correction": 75000,
+    "uncertainty": 50000
+  },
+  "rules": [
+    "structural holdouts",
+    "adversarial holdout",
+    "uncertainty holdout",
+    "near-duplicate audit",
+    "random split alone insufficient"
+  ]
+}

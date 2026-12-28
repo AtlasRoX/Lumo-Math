@@ -1,0 +1,217 @@
+[
+  {
+    "id": "d11_train_00000000",
+    "task": "mathematical_physics",
+    "split": "train",
+    "domain": "mathematical_physics",
+    "subdomain": "vectors",
+    "principles": [
+      "vectors"
+    ],
+    "difficulty": 5,
+    "input": {
+      "natural_language": "Compute the cross product of (3,-5,8) and (-8,8,-6).",
+      "latex": "\\displaystyle \\mathbf u=(3,-5,8), \\mathbf v=(-8,8,-6), \\mathbf u\\times\\mathbf v=?",
+      "input_mode": "mixed"
+    },
+    "assumptions": [
+      "Use the stated physical model and constants.",
+      "Use SI units unless another unit is explicitly specified."
+    ],
+    "solution": {
+      "steps": [
+        "\\( \\mathbf u\\times\\mathbf v \\= (-34,-46,-16) \\)."
+      ],
+      "final_answer": "<-34,-46,-16>",
+      "latex_solution": "\\begin{aligned}\n\\( \\mathbf u\\times\\mathbf v \\= (-34,-46,-16) \\).\n\\end{aligned}"
+    },
+    "physical_quantity": "vector",
+    "unit": "derived",
+    "verification": {
+      "method": "deterministic_construction",
+      "status": "pass",
+      "check": "cross product orthogonality"
+    },
+    "bias_profile": "neutral",
+    "synthetic": true
+  },
+  {
+    "id": "d11_concept_composition_00000000",
+    "task": "mathematical_physics",
+    "split": "concept_composition",
+    "domain": "mathematical_physics",
+    "subdomain": "vectors",
+    "principles": [
+      "vectors"
+    ],
+    "difficulty": 7,
+    "input": {
+      "natural_language": "Compute the cross product of (-6,-2,3) and (-5,-2,-1).",
+      "latex": "\\displaystyle \\mathbf u=(-6,-2,3), \\mathbf v=(-5,-2,-1), \\mathbf u\\times\\mathbf v=?",
+      "input_mode": "mixed"
+    },
+    "assumptions": [
+      "Use the stated physical model and constants.",
+      "Use SI units unless another unit is explicitly specified."
+    ],
+    "solution": {
+      "steps": [
+        "\\( \\mathbf u\\times\\mathbf v \\= (8,-21,2) \\).",
+        "Perform a final law, unit, and sign consistency check."
+      ],
+      "final_answer": "<8,-21,2>",
+      "latex_solution": "\\begin{aligned}\n\\( \\mathbf u\\times\\mathbf v \\= (8,-21,2) \\).\n\\end{aligned}"
+    },
+    "physical_quantity": "vector",
+    "unit": "derived",
+    "verification": {
+      "method": "deterministic_construction",
+      "status": "pass",
+      "check": "cross product orthogonality"
+    },
+    "bias_profile": "neutral",
+    "synthetic": true,
+    "concept_composition": true
+  },
+  {
+    "id": "d11_latex_stress_00000000",
+    "task": "mathematical_physics",
+    "split": "latex_stress",
+    "domain": "electromagnetism",
+    "subdomain": "DC circuits",
+    "principles": [
+      "DC circuits"
+    ],
+    "difficulty": 6,
+    "input": {
+      "natural_language": "A 7 V source drives 15 ohm and 18 ohm resistors in series. Find current.",
+      "latex": "\\displaystyle V=7\\,\\mathrm{V}, R_1=15\\,\\Omega, R_2=18\\,\\Omega",
+      "input_mode": "mixed",
+      "latex_variants": [
+        "\\displaystyle V=7\\,\\mathrm{V}, R_1=15\\,\\Omega, R_2=18\\,\\Omega",
+        "$\\displaystyle V=7\\,\\mathrm{V}, R_1=15\\,\\Omega, R_2=18\\,\\Omega$",
+        "\\[\\displaystyle V=7\\,\\mathrm{V}, R_1=15\\,\\Omega, R_2=18\\,\\Omega\\]"
+      ]
+    },
+    "assumptions": [
+      "Use the stated physical model and constants.",
+      "Use SI units unless another unit is explicitly specified."
+    ],
+    "solution": {
+      "steps": [
+        "\\(R_{eq}=R_1+R_2=33\\,\\Omega\\).",
+        "\\(I=V/R_{eq}=0.212121\\,\\mathrm{A}\\)."
+      ],
+      "final_answer": "0.212121 A",
+      "latex_solution": "\\begin{aligned}\n\\(R_{eq}=R_1+R_2=33\\,\\Omega\\).\n\\(I=V/R_{eq}=0.212121\\,\\mathrm{A}\\).\n\\end{aligned}"
+    },
+    "physical_quantity": "current",
+    "unit": "A",
+    "verification": {
+      "method": "deterministic_construction",
+      "status": "pass",
+      "check": "Ohm's law and series resistance"
+    },
+    "bias_profile": "neutral",
+    "synthetic": true,
+    "output_contract": {
+      "require_latex": true,
+      "require_display_math": true,
+      "require_boxed_final": true
+    }
+  },
+  {
+    "id": "d11_unit_dimension_00000000",
+    "task": "mathematical_physics",
+    "split": "unit_dimension",
+    "domain": "electromagnetism",
+    "subdomain": "DC circuits",
+    "principles": [
+      "DC circuits"
+    ],
+    "difficulty": 6,
+    "input": {
+      "natural_language": "A 8 V source drives 10 ohm and 5 ohm resistors in series. Find current.",
+      "latex": "\\displaystyle V=8\\,\\mathrm{V}, R_1=10\\,\\Omega, R_2=5\\,\\Omega",
+      "input_mode": "mixed"
+    },
+    "assumptions": [
+      "Use the stated physical model and constants.",
+      "Use SI units unless another unit is explicitly specified."
+    ],
+    "solution": {
+      "steps": [
+        "\\(R_{eq}=R_1+R_2=15\\,\\Omega\\).",
+        "\\(I=V/R_{eq}=0.533333\\,\\mathrm{A}\\)."
+      ],
+      "final_answer": "0.533333 A",
+      "latex_solution": "\\begin{aligned}\n\\(R_{eq}=R_1+R_2=15\\,\\Omega\\).\n\\(I=V/R_{eq}=0.533333\\,\\mathrm{A}\\).\n\\end{aligned}"
+    },
+    "physical_quantity": "current",
+    "unit": "A",
+    "verification": {
+      "method": "deterministic_construction",
+      "status": "pass",
+      "check": "Ohm's law and series resistance",
+      "unit_check_required": true
+    },
+    "bias_profile": "neutral",
+    "synthetic": true
+  },
+  {
+    "id": "d11_error_correction_00000000",
+    "task": "mathematical_physics",
+    "split": "error_correction",
+    "domain": "relativity",
+    "subdomain": "mass-energy",
+    "principles": [
+      "mass-energy"
+    ],
+    "difficulty": 6,
+    "input": {
+      "natural_language": "Using E=mc^2, find rest energy of 4 kg.",
+      "latex": "\\displaystyle E=mc^2, m=4\\,\\mathrm{kg}, c=299792458\\,\\mathrm{m s^{-1}}",
+      "input_mode": "mixed"
+    },
+    "assumptions": [
+      "Use the stated physical model and constants.",
+      "Use SI units unless another unit is explicitly specified."
+    ],
+    "solution": {
+      "steps": [
+        "\\(E=mc^2\\).",
+        "\\(E=359502071494727056\\,\\mathrm{J}\\)."
+      ],
+      "final_answer": "359502071494727056 J",
+      "latex_solution": "\\begin{aligned}\n\\(E=mc^2\\).\n\\(E=359502071494727056\\,\\mathrm{J}\\).\n\\end{aligned}"
+    },
+    "physical_quantity": "energy",
+    "unit": "J",
+    "verification": {
+      "method": "deterministic_construction",
+      "status": "pass",
+      "check": "E=mc²"
+    },
+    "bias_profile": "neutral",
+    "synthetic": true,
+    "flawed_solution": {
+      "steps": [
+        "\\(E=mc^2\\).",
+        "\\(E=359502071494727056\\,\\mathrm{J}\\). [INTENTIONAL ERROR]"
+      ],
+      "step_labels": [
+        "correct",
+        "incorrect"
+      ],
+      "first_error_index": 1,
+      "error_type": "localized_derivation_corruption"
+    },
+    "correction": {
+      "correct_steps": [
+        "\\(E=mc^2\\).",
+        "\\(E=359502071494727056\\,\\mathrm{J}\\)."
+      ],
+      "final_answer": "359502071494727056 J"
+    }
+  }
+]

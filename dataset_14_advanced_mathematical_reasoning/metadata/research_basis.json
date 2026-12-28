@@ -1,0 +1,8 @@
+{
+  "PRM800K": "step-level process supervision",
+  "DeepMind Mathematics Dataset": "procedural generation/curriculum",
+  "DeepSeekMath": "math data selection and GRPO",
+  "AlphaProof": "formal proof search with RL and auto-formalization",
+  "AlphaGeometry": "large-scale synthetic symbolic deduction",
+  "LeanDojo": "proof-state and premise-aware evaluation"
+}

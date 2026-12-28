@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "total_rows": 1500000,
+  "unique_ids": 1500000,
+  "schema_errors": 0,
+  "structural_errors": 0,
+  "bias_flags": 0,
+  "split_counts": {
+    "train": 1000000,
+    "validation": 100000,
+    "test": 100000,
+    "depth_extrapolation": 75000,
+    "concept_composition": 75000,
+    "adversarial": 50000,
+    "solution_diversity": 50000,
+    "error_correction": 50000
+  },
+  "expected": {
+    "train": 1000000,
+    "validation": 100000,
+    "test": 100000,
+    "depth_extrapolation": 75000,
+    "concept_composition": 75000,
+    "adversarial": 50000,
+    "solution_diversity": 50000,
+    "error_correction": 50000
+  }
+}

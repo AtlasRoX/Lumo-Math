@@ -1,0 +1,7 @@
+{
+  "PhysicsEval": "19,609 annotated problems across 19 physics categories; LaTeX annotation, step-wise solutions, difficulty and physical-principle metadata are central features.",
+  "SciBench": "College-level scientific problems emphasize domain knowledge, multi-step reasoning, complex numerical computation and detailed solutions.",
+  "PhysGym": "Physics problems can expose symbolic equations, executable simulation, variable meanings, units and step-by-step solutions.",
+  "PHYSICS": "Physics reasoning work explicitly requires LaTeX formulas in solution processes and distinguishes undergraduate/postgraduate difficulty.",
+  "DeepMind Mathematics Dataset": "Procedural generation and curriculum/extrapolation support scalable mathematical reasoning."
+}

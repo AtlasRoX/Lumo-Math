@@ -1,0 +1,7 @@
+{
+  "miniF2F": "Formal Olympiad-level benchmark spanning Lean, Isabelle, Metamath and HOL Light; includes held-out validation/test and formal statements.",
+  "miniF2F_updated": "Updated versions emphasize fixing misformalizations and matching informal statements to formal statements; this motivates statement/proof alignment audits.",
+  "LeanDojo": "Extracts theorem/proof data from Lean and provides fine-grained premise annotations and challenging splits with novel premises; retrieval is a key theorem-proving bottleneck.",
+  "IMO_Lean_dataset": "A 2024 dataset develops ~900 intermediate lemmas and thousands of lines of Lean proof to make difficult theorem proving more decomposable and diagnosable.",
+  "Rocq_miniF2F": "Shows value of translating formal mathematics to another proof assistant and machine-checking the result."
+}

@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "train": 1000000,
+    "validation": 100000,
+    "test": 100000,
+    "depth_extrapolation": 75000,
+    "concept_composition": 75000,
+    "latex_stress": 50000,
+    "proof_repair": 50000,
+    "counterexample": 50000
+  },
+  "total": 1500000,
+  "generation_audit": "completed",
+  "compiler_audit": "not run; Lean/Lake unavailable",
+  "status": "CERTIFICATION_READY_NOT_CERTIFIED"
+}

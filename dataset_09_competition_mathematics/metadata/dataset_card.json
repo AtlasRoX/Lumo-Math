@@ -1,0 +1,32 @@
+{
+  "name": "Competition Mathematics & Olympiad-Style Reasoning",
+  "version": "1.0.0",
+  "seed": 20260922,
+  "total_rows": 1500000,
+  "purpose": "Synthetic competition-mathematics training corpus emphasizing structured derivations, generalization, adversarial robustness, alternative solutions and error correction.",
+  "domains": [
+    "algebra",
+    "number theory",
+    "combinatorics",
+    "probability",
+    "sequences",
+    "geometry",
+    "invariants",
+    "inequalities",
+    "multi-concept"
+  ],
+  "principles": [
+    "procedural generation",
+    "exact answer construction",
+    "structural difficulty",
+    "held-out generalization",
+    "verification",
+    "error supervision",
+    "neutral mathematical language",
+    "no copied benchmark statements"
+  ],
+  "limitations": [
+    "Synthetic templates cannot guarantee genuinely novel olympiad insight.",
+    "No dataset can honestly guarantee philosophical perfection or zero bias; this release makes the target explicit and auditable."
+  ]
+}

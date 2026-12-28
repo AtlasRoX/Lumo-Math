@@ -1,0 +1,52 @@
+{
+  "name": "University Mathematics with Native LaTeX I/O & Structured Solutions",
+  "version": "1.0.0",
+  "seed": 20260922,
+  "total_rows": 1500000,
+  "goal": "Train a model to map natural-language and LaTeX mathematical inputs to rigorous university-level step-by-step solutions and polished LaTeX outputs.",
+  "coverage": [
+    "linear_algebra",
+    "calculus_diff",
+    "calculus_integral",
+    "calculus_limit",
+    "ode_linear",
+    "ode_forced",
+    "probability",
+    "statistics_mean",
+    "complex_num",
+    "sequence",
+    "combinatorics",
+    "abstract_group",
+    "real_analysis",
+    "topology",
+    "numerical",
+    "optimization",
+    "vector_calc",
+    "induction",
+    "logic"
+  ],
+  "input_modes": [
+    "natural_language",
+    "LaTeX",
+    "mixed"
+  ],
+  "output_modes": [
+    "structured_steps",
+    "final_answer",
+    "LaTeX_solution",
+    "verification"
+  ],
+  "design": [
+    "procedural exact construction",
+    "structural difficulty",
+    "held-out depth/composition",
+    "LaTeX stress",
+    "adversarial distractors",
+    "error correction",
+    "neutral domain language"
+  ],
+  "limitations": [
+    "Synthetic data cannot guarantee novel mathematical insight.",
+    "No dataset can honestly guarantee perfect calibration or zero bias; explicit audits and neutral-domain controls are used instead."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "required": [
+    "parse",
+    "elaboration",
+    "kernel/typechecker",
+    "exact imports",
+    "stdout/stderr capture"
+  ],
+  "certificate": [
+    "lean_version",
+    "mathlib_revision",
+    "statement_hash",
+    "proof_hash",
+    "exit_code"
+  ],
+  "failure_classes": [
+    "parse_error",
+    "elaboration_error",
+    "type_error",
+    "unknown_constant",
+    "tactic_failure",
+    "timeout"
+  ]
+}
