@@ -1,0 +1,11 @@
+{
+  "train": "1M mixed tool-use, tool-free, orchestration, computation and verification examples",
+  "validation": "100k held-out instances",
+  "test": "100k held-out instances",
+  "depth_generalization": "longer tool-reasoning chains",
+  "tool_selection": "hard choices among appropriate/inappropriate tools",
+  "tool_robustness": "malformed calls, wrong calls and result misinterpretation",
+  "tool_abstention": "cases where no tool should be called because information is insufficient",
+  "cross_tool": "independent tool outputs must agree",
+  "tool_recovery": "failed call followed by diagnosis and corrected retry"
+}

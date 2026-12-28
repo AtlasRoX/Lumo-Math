@@ -1,0 +1,42 @@
+[
+  {
+    "task": "symbolic_simplification",
+    "count": 150000
+  },
+  {
+    "task": "expansion",
+    "count": 100000
+  },
+  {
+    "task": "factoring",
+    "count": 100000
+  },
+  {
+    "task": "linear_equation",
+    "count": 200000
+  },
+  {
+    "task": "quadratic_equation",
+    "count": 150000
+  },
+  {
+    "task": "systems_of_equations",
+    "count": 100000
+  },
+  {
+    "task": "inequality",
+    "count": 75000
+  },
+  {
+    "task": "rational_expression",
+    "count": 50000
+  },
+  {
+    "task": "polynomial_operation",
+    "count": 50000
+  },
+  {
+    "task": "substitution",
+    "count": 25000
+  }
+]

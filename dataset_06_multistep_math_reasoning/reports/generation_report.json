@@ -1,0 +1,13 @@
+{
+  "rows": 1500000,
+  "status": "generated",
+  "seed": 20260922,
+  "hard_suites": [
+    "depth_extrapolation",
+    "concept_composition",
+    "path_diversity",
+    "error_correction",
+    "insufficient_information"
+  ],
+  "verification_design": "schema + deterministic generation + exact semantic metadata"
+}

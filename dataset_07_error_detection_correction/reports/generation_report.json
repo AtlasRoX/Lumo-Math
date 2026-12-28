@@ -1,0 +1,7 @@
+{
+  "status": "generated",
+  "rows": 1400000,
+  "seed": 20260922,
+  "verification_design": "step-level labels + semantic metadata + split isolation",
+  "bias_flags_expected": 0
+}

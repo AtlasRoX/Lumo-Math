@@ -1,0 +1,63 @@
+[
+  {
+    "task": "algebra_linear",
+    "problem": "Solve the equation -12x - 4 = 296.",
+    "answer": "-25",
+    "semantic": {
+      "equation": "-12*x+(-4)=296",
+      "variable": "x"
+    },
+    "example_type": "linear"
+  },
+  {
+    "task": "percentage_change",
+    "problem": "The original amount is 220. After a 75% increase, what is the resulting amount?",
+    "answer": "385",
+    "semantic": {
+      "original": 220,
+      "percent": 75,
+      "operation": "increase"
+    },
+    "example_type": "percentage"
+  },
+  {
+    "task": "ratio",
+    "problem": "The ratio of red items to blue items is 2:14. If there are 60 red items, how many blue items are there?",
+    "answer": "420",
+    "semantic": {
+      "ratio": [
+        2,
+        14
+      ],
+      "known": 60
+    },
+    "example_type": "ratio"
+  },
+  {
+    "task": "geometry_area",
+    "problem": "A rectangle has width 16 units and length 28 units. What is its area?",
+    "answer": "448 square units",
+    "semantic": {
+      "formula": "A=w*h"
+    },
+    "example_type": "geometry"
+  },
+  {
+    "task": "insufficient_information",
+    "problem": "A rectangle has perimeter 20 units. What is its area?",
+    "answer": "Cannot be determined uniquely.",
+    "semantic": {
+      "reason": "perimeter alone does not determine both side lengths"
+    },
+    "example_type": "insufficient"
+  },
+  {
+    "task": "ambiguity_detection",
+    "problem": "What is the value of 12 \u00f7 3(2 + 1)?",
+    "answer": "Ambiguous as written; a multiplication/division convention must be specified.",
+    "semantic": {
+      "reason": "mixed division and implicit multiplication notation can be interpreted differently"
+    },
+    "example_type": "ambiguous"
+  }
+]

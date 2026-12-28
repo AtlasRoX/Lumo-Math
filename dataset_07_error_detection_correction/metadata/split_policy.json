@@ -1,0 +1,10 @@
+{
+  "train": "900k mixed correct/incorrect trajectories",
+  "validation": "100k mixed trajectories",
+  "test": "100k held-out instances",
+  "depth_generalization": "longer traces than ordinary training",
+  "semantic_generalization": "paraphrase/semantic invariance",
+  "adversarial": "plausible but invalid reasoning and contradictions",
+  "first_error_localization": "focus on exact first invalid step",
+  "abstention": "underdetermined problems where a confident numeric answer is wrong"
+}

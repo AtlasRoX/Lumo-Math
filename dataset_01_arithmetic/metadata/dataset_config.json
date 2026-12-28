@@ -1,0 +1,48 @@
+{
+  "dataset_id": "dataset_01_arithmetic_v1",
+  "seed": 20260922,
+  "total_rows": 700000,
+  "split_rows": {
+    "train": 500000,
+    "validation": 50000,
+    "test": 50000,
+    "extrapolation_range": 50000,
+    "extrapolation_length": 50000
+  },
+  "train_operation_totals": {
+    "addition": 120000,
+    "subtraction": 120000,
+    "multiplication": 120000,
+    "division": 80000,
+    "modulo": 25000,
+    "power": 15000,
+    "sqrt": 10000,
+    "absolute_value": 10000
+  },
+  "difficulty_weights": {
+    "easy": 0.25,
+    "medium": 0.35,
+    "hard": 0.25,
+    "extreme": 0.15
+  },
+  "csv_columns": [
+    "id",
+    "operand_a",
+    "operator",
+    "operand_b",
+    "expression",
+    "result"
+  ],
+  "natural_language": false,
+  "reasoning_trace": false,
+  "semantics": {
+    "division": "exact finite decimal only",
+    "modulo": "integer inputs, positive divisor",
+    "power": "integer base and non-negative integer exponent",
+    "sqrt": "perfect-square only"
+  },
+  "extrapolation": {
+    "range": "larger magnitude than training",
+    "length": "larger digit lengths than training"
+  }
+}

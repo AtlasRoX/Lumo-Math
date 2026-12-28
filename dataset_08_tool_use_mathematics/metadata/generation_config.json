@@ -1,0 +1,8 @@
+{
+  "seed": 20260922,
+  "format": "JSONL UTF-8 gzip",
+  "exact_arithmetic": "Python integers/Fraction",
+  "tool_policy": "Every positive tool example has an expected tool; no-tool examples explicitly label tool_required=false.",
+  "verification": "semantic metadata and deterministic constructions; downstream users should independently re-verify before training.",
+  "important": "Tool-call syntax is abstract and provider-neutral; adapt it to the actual runtime API schema during fine-tuning."
+}

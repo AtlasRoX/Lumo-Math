@@ -1,0 +1,5 @@
+Dataset 02 – Mathematical Expressions v1.0.0
+
+This dataset package is synthetic and generated for the user's math-model research project. No rows were copied from the external datasets cited in the research notes. The cited projects are references for methodology and evaluation design.
+
+You may use, modify, regenerate, and redistribute the generated data for research and development, subject to any downstream restrictions applicable to software or third-party components separately included in the package.

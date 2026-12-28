@@ -1,0 +1,9 @@
+operation_type,operator_token,arity,semantics,result_semantics
+addition,+,binary,core arithmetic,exact decimal
+subtraction,-,binary,core arithmetic,exact decimal
+multiplication,*,binary,core arithmetic,exact decimal
+division,/,binary,exact division only,exact decimal
+modulo,%,binary,"integer remainder, positive divisor",integer exact
+power,pow,binary,"integer base, non-negative integer exponent",integer exact
+sqrt,sqrt,unary,perfect-square radicand only,integer exact
+absolute_value,abs,unary,signed integer or fixed-point decimal,exact decimal

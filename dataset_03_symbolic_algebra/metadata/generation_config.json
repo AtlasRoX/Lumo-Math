@@ -1,0 +1,16 @@
+{
+  "seed": 20260922,
+  "counts": {
+    "symbolic_simplification": 150000,
+    "expansion": 100000,
+    "factoring": 100000,
+    "linear_equation": 200000,
+    "quadratic_equation": 150000,
+    "systems_of_equations": 100000,
+    "inequality": 75000,
+    "rational_expression": 50000,
+    "polynomial_operation": 50000,
+    "substitution": 25000
+  },
+  "split_rule": "30/3/3/4 lines per 40-row cycle = 75/7.5/7.5% core"
+}

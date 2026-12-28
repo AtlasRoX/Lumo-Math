@@ -1,0 +1,9 @@
+{
+  "train": "semantic families sampled from calibrated quotas",
+  "validation": "same family distribution, held out instances",
+  "test": "same family distribution, held out instances",
+  "compositional_test": "held-out multi-operation natural-language composition",
+  "linguistic_test": "paraphrase/template variation not used as a training requirement",
+  "adversarial_test": "distractors, domain constraints, comparison and underdetermination",
+  "ambiguity_test": "insufficient information, missing units/references, notation ambiguity"
+}

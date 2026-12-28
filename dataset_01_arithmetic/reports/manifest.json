@@ -1,0 +1,31 @@
+{
+  "dataset_id": "dataset_01_arithmetic_v1",
+  "seed": 20260922,
+  "files": {
+    "data/extrapolation_length.csv": {
+      "sha256": "14aaa2913854452e295b8e10a71e63e6015098dd69e531a5a2ffafbc1db20dfd",
+      "bytes": 3115859,
+      "rows": 50000
+    },
+    "data/extrapolation_range.csv": {
+      "sha256": "8f87c2035ede7062a8146b2940991d2f96560eaec8d3deb0973692cec52da5b1",
+      "bytes": 2691972,
+      "rows": 50000
+    },
+    "data/test.csv": {
+      "sha256": "86414baa57a1ef435903b0e919ad9b0eba00e4a81af0c4c7268fedc35b924485",
+      "bytes": 2433659,
+      "rows": 50000
+    },
+    "data/train.csv": {
+      "sha256": "335fe296f6dfcdb567285ca9655254b4ff949894dcccaa506f515b7eb8127c7f",
+      "bytes": 24345342,
+      "rows": 500000
+    },
+    "data/validation.csv": {
+      "sha256": "a8b9f1c7b84c861836ce40cd0462776576475e5641f4ff063aa04707d436022f",
+      "bytes": 2433579,
+      "rows": 50000
+    }
+  }
+}

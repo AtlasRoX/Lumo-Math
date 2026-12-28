@@ -1,0 +1,12 @@
+{
+  "name": "Dataset 04 \u2013 Structured Mathematical Reasoning",
+  "version": "1.0.0",
+  "total_rows": 1690000,
+  "purpose": "Multi-step mathematical reasoning, strategy selection, intermediate-state reasoning, verification, error correction, adversarial reasoning and structural generalization.",
+  "research_basis": [
+    "DeepMind Mathematics Dataset",
+    "process supervision / step verification",
+    "SymPy exact symbolic verification"
+  ],
+  "trace_policy": "Structured mathematical state transitions; not unrestricted hidden chain-of-thought."
+}

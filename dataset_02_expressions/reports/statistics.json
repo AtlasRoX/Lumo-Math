@@ -1,0 +1,337 @@
+{
+  "main": {
+    "train.csv": {
+      "rows": 750000,
+      "difficulty": {
+        "L1": 75000,
+        "L2": 292552,
+        "L4": 180000,
+        "L5": 90000,
+        "L3": 112448
+      },
+      "operation_count": {
+        "1": 75000,
+        "3": 202638,
+        "5": 61035,
+        "8": 90000,
+        "4": 112448,
+        "2": 89914,
+        "7": 58741,
+        "6": 60224
+      },
+      "ast_depth": {
+        "1": 75000,
+        "2": 275243,
+        "4": 151741,
+        "3": 224296,
+        "5": 22433,
+        "6": 1287
+      },
+      "primary_operation": {
+        "*": 180000,
+        "-": 180000,
+        "^": 25000,
+        "/": 120000,
+        "+": 180000,
+        "abs": 20000,
+        "sqrt": 20000,
+        "%": 25000
+      },
+      "features": {
+        "has_parentheses": 649067,
+        "has_decimal": 213185,
+        "has_division": 253095,
+        "has_modulo": 61692,
+        "has_negative": 8974,
+        "has_power": 83192,
+        "has_sqrt": 37939,
+        "has_abs": 45488,
+        "precedence_sensitive": 484491
+      },
+      "result_kind": {
+        "integer": 368590,
+        "fraction": 219816,
+        "finite_decimal": 161594
+      },
+      "max_operand_digits": {
+        "3": 255380,
+        "2": 285048,
+        "1": 30369,
+        "4": 81147,
+        "5": 80281,
+        "8": 9389,
+        "6": 5354,
+        "7": 3032
+      }
+    },
+    "validation.csv": {
+      "rows": 75000,
+      "difficulty": {
+        "L2": 29191,
+        "L1": 7500,
+        "L4": 18000,
+        "L3": 11309,
+        "L5": 9000
+      },
+      "operation_count": {
+        "3": 20059,
+        "1": 7500,
+        "7": 5955,
+        "5": 6114,
+        "2": 9132,
+        "4": 11309,
+        "8": 9000,
+        "6": 5931
+      },
+      "ast_depth": {
+        "2": 27478,
+        "1": 7500,
+        "4": 15299,
+        "3": 22429,
+        "5": 2175,
+        "6": 119
+      },
+      "primary_operation": {
+        "-": 18000,
+        "*": 18000,
+        "+": 18000,
+        "/": 12000,
+        "sqrt": 2000,
+        "%": 2500,
+        "abs": 2000,
+        "^": 2500
+      },
+      "features": {
+        "has_parentheses": 64887,
+        "has_decimal": 21585,
+        "has_division": 25279,
+        "has_modulo": 6163,
+        "has_negative": 950,
+        "has_power": 8262,
+        "has_sqrt": 3739,
+        "has_abs": 4531,
+        "precedence_sensitive": 48367
+      },
+      "result_kind": {
+        "finite_decimal": 16434,
+        "integer": 36617,
+        "fraction": 21949
+      },
+      "max_operand_digits": {
+        "3": 25475,
+        "4": 8189,
+        "2": 28353,
+        "5": 8189,
+        "6": 566,
+        "1": 3028,
+        "8": 920,
+        "7": 280
+      }
+    },
+    "test.csv": {
+      "rows": 75000,
+      "difficulty": {
+        "L4": 18000,
+        "L3": 11220,
+        "L2": 29280,
+        "L5": 9000,
+        "L1": 7500
+      },
+      "operation_count": {
+        "7": 5912,
+        "6": 6056,
+        "4": 11220,
+        "3": 20218,
+        "5": 6032,
+        "8": 9000,
+        "2": 9062,
+        "1": 7500
+      },
+      "ast_depth": {
+        "4": 15209,
+        "3": 22329,
+        "2": 27573,
+        "1": 7500,
+        "5": 2288,
+        "6": 101
+      },
+      "primary_operation": {
+        "/": 12000,
+        "*": 18000,
+        "abs": 2000,
+        "-": 18000,
+        "+": 18000,
+        "sqrt": 2000,
+        "^": 2500,
+        "%": 2500
+      },
+      "features": {
+        "has_parentheses": 64889,
+        "has_decimal": 21435,
+        "has_division": 25437,
+        "has_modulo": 6129,
+        "has_negative": 921,
+        "has_power": 8333,
+        "has_sqrt": 3794,
+        "has_abs": 4565,
+        "precedence_sensitive": 48287
+      },
+      "result_kind": {
+        "fraction": 22073,
+        "finite_decimal": 16304,
+        "integer": 36623
+      },
+      "max_operand_digits": {
+        "3": 25513,
+        "4": 8109,
+        "5": 8008,
+        "2": 28552,
+        "1": 3018,
+        "8": 926,
+        "7": 300,
+        "6": 574
+      }
+    },
+    "extrapolation_length.csv": {
+      "rows": 50000,
+      "difficulty": {
+        "L5": 50000
+      },
+      "operation_count": {
+        "16": 5134,
+        "12": 6423,
+        "9": 7409,
+        "13": 5982,
+        "11": 6710,
+        "14": 5810,
+        "15": 5412,
+        "10": 7120
+      },
+      "ast_depth": {
+        "5": 28091,
+        "4": 15067,
+        "6": 6842
+      },
+      "primary_operation": {
+        "+": 12000,
+        "*": 12000,
+        "/": 8000,
+        "-": 12000,
+        "sqrt": 1333,
+        "%": 1667,
+        "^": 1667,
+        "abs": 1333
+      },
+      "features": {
+        "has_parentheses": 50000,
+        "has_decimal": 14140,
+        "has_division": 30478,
+        "has_modulo": 10284,
+        "has_negative": 2034,
+        "has_power": 12337,
+        "has_sqrt": 5216,
+        "has_abs": 6627,
+        "precedence_sensitive": 49561
+      },
+      "result_kind": {
+        "finite_decimal": 6973,
+        "fraction": 27463,
+        "integer": 15564
+      },
+      "max_operand_digits": {
+        "5": 5828,
+        "3": 31088,
+        "2": 2291,
+        "4": 5586,
+        "1": 3052,
+        "6": 575,
+        "8": 1185,
+        "7": 395
+      }
+    },
+    "extrapolation_depth.csv": {
+      "rows": 50000,
+      "difficulty": {
+        "L5": 50000
+      },
+      "operation_count": {
+        "12": 9725,
+        "11": 10164,
+        "8": 8252,
+        "9": 11100,
+        "10": 10759
+      },
+      "ast_depth": {
+        "8": 17772,
+        "7": 19242,
+        "9": 12986
+      },
+      "primary_operation": {
+        "abs": 1333,
+        "+": 12000,
+        "-": 12000,
+        "/": 8000,
+        "*": 12000,
+        "^": 1667,
+        "%": 1667,
+        "sqrt": 1333
+      },
+      "features": {
+        "has_parentheses": 50000,
+        "has_decimal": 14452,
+        "has_division": 14322,
+        "has_modulo": 3509,
+        "has_negative": 420,
+        "has_power": 4910,
+        "has_sqrt": 2161,
+        "has_abs": 2464,
+        "precedence_sensitive": 48917
+      },
+      "result_kind": {
+        "finite_decimal": 10216,
+        "fraction": 12377,
+        "integer": 27407
+      },
+      "max_operand_digits": {
+        "3": 39937,
+        "4": 5171,
+        "5": 4311,
+        "6": 149,
+        "8": 328,
+        "7": 104
+      }
+    }
+  },
+  "diagnostics": {
+    "precedence_pairs.csv": {
+      "rows": 10000,
+      "types": {
+        "precedence_pair": 10000
+      }
+    },
+    "equivalence_pairs.csv": {
+      "rows": 10000,
+      "types": {
+        "equivalence_pair": 10000
+      }
+    },
+    "unary_edge_cases.csv": {
+      "rows": 10000,
+      "types": {
+        "unary_edge_case": 10000
+      }
+    },
+    "magnitude_extrapolation.csv": {
+      "rows": 25000,
+      "types": {
+        "magnitude_extrapolation": 25000
+      }
+    },
+    "structural_composition.csv": {
+      "rows": 10000,
+      "types": {
+        "structural_composition": 10000
+      }
+    }
+  }
+}

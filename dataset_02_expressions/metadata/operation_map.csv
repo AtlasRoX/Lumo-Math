@@ -1,0 +1,10 @@
+operator,meaning,operand_constraints,notes
++,addition,any exact numeric operands,Core arithmetic.
+-,subtraction,any exact numeric operands,Core arithmetic.
+*,multiplication,any exact numeric operands,Core arithmetic.
+/,division,denominator non-zero,Exact rational evaluation.
+%,modulo,integer operands and positive divisor,Exact integer remainder.
+^,power,integer exponent 0–6 and 0^0 excluded,Power is bounded to keep labels controlled.
+sqrt,square root,perfect rational square input,Exact square root only.
+abs,absolute value,one numeric expression,Unary function.
+unary_negation,sign inversion,one expression,Serialized as -(...) to stay distinct from negative numeric literals.

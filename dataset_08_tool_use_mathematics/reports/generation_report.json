@@ -1,0 +1,7 @@
+{
+  "status": "generated",
+  "rows": 1375000,
+  "seed": 20260922,
+  "design": "tool choice + argument formation + result integration + verification + recovery + abstention",
+  "bias_flags_expected": 0
+}

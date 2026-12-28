@@ -1,0 +1,6 @@
+Dataset 02 – Mathematical Expressions
+Version: 1.0.0
+Generation seed: 20260922
+Main rows: 1,000,000
+Diagnostic rows: 65,000
+Build date: 2026-09-22

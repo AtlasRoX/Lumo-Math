@@ -1,0 +1,94 @@
+{
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "067fd89363d80a66ccf21453fcd43cd2ba3b88bde7fbe7d9f55a7bda9463b4d4",
+      "bytes": 65
+    },
+    {
+      "path": "README.md",
+      "sha256": "55ed4dbcf665e1f90d977b6aa1dadded2ac877417847f3f12efd29790a6e3d4e",
+      "bytes": 1952
+    },
+    {
+      "path": "build.py",
+      "sha256": "c34ba646c58a8ea743073cb833565284a05a7983f5e8b83396f0176fd32e99fb",
+      "bytes": 14203
+    },
+    {
+      "path": "data/error_edge_test.jsonl.gz",
+      "sha256": "bee4dfedcd6cb21ef21f7ca90012af875a8c2dcafcf8baa6be1c19a949591dba",
+      "bytes": 173769
+    },
+    {
+      "path": "data/extrapolation_depth.jsonl.gz",
+      "sha256": "651eba36dee976602195a13fe8e153aaf6bffeacf03a006295b0a48b18edbae0",
+      "bytes": 558025
+    },
+    {
+      "path": "data/extrapolation_length.jsonl.gz",
+      "sha256": "93f5ecd3af61e23af98f37050ef506147a373d1308eb58f9b15bd0f8b03ea4a6",
+      "bytes": 848438
+    },
+    {
+      "path": "data/structural_test.jsonl.gz",
+      "sha256": "1435dd9657e8dc8290993c4dcc4cc47b09bf53f32dd4c472288e3c5166228060",
+      "bytes": 585333
+    },
+    {
+      "path": "data/test.jsonl.gz",
+      "sha256": "050913a636cca95db4ba27c53f15e1eeb7864f26fbf9ae8bcfcbecc6566f2a45",
+      "bytes": 1690006
+    },
+    {
+      "path": "data/train.jsonl.gz",
+      "sha256": "e3f577e03daa93268e8baf5b7fe2bd94e5e1be4b0252ca83496bb2ecf66bdaea",
+      "bytes": 11478162
+    },
+    {
+      "path": "data/validation.jsonl.gz",
+      "sha256": "71a4d3ceb6cc2c7ac9c6cedccb10e5db5596c83013f7f872848d67aa107327a8",
+      "bytes": 1165269
+    },
+    {
+      "path": "examples/examples.json",
+      "sha256": "f38b2440e0a79b2515de4e530426e996a715749ed93d5647a4e512592deab79e",
+      "bytes": 316
+    },
+    {
+      "path": "finish.py",
+      "sha256": "7180de62a7b07beb9258e3172ea5dd4bbbb4b13edf957b0a63523312273cd353",
+      "bytes": 9172
+    },
+    {
+      "path": "generator/audit_dataset.py",
+      "sha256": "ab3177a8f4d8415ee50580ee7ca06451aeed3888b8431982436addd9ce885604",
+      "bytes": 478
+    },
+    {
+      "path": "metadata/dataset_card.json",
+      "sha256": "ee7c33e8fd28e085ef6c8f871943713c92f156edfd9a4b0e7548dc5e5f422943",
+      "bytes": 1387
+    },
+    {
+      "path": "metadata/generation_config.json",
+      "sha256": "d5356a75ceef999d1bdaf928d7940bc817d1d0c30c7e3b317d320d1b7326e562",
+      "bytes": 421
+    },
+    {
+      "path": "metadata/task_distribution.json",
+      "sha256": "83b7c52e179a302aa436364ef4265d4ae18154fd9470275b5478cc477831e499",
+      "bytes": 603
+    },
+    {
+      "path": "notebooks/dataset_03_colab.ipynb",
+      "sha256": "2d0c3c13a03a33c9e8fa494aa87d19270a12a9a974e800d39360c9728d7765c6",
+      "bytes": 705
+    },
+    {
+      "path": "reports/generation_report.json",
+      "sha256": "b835dd11bff54ae5aac73ff546324b57e63405b2ce7c97ab1b0d6129bc9a3706",
+      "bytes": 803
+    }
+  ]
+}

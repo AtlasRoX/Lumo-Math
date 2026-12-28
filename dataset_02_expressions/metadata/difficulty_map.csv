@@ -1,0 +1,6 @@
+difficulty,operation_count,training_role
+L1,1,Single-operation expressions; primitive composition boundary.
+L2,2-3,Short compositions with limited precedence/grouping.
+L3,3-4,Moderate compositions with parentheses and mixed operators.
+L4,5-7,Deep compositional expressions with several dependencies.
+L5,8,Maximum main-training operation budget; strongest in-distribution composition.

@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "total_rows": 1690000,
+  "split_counts": {
+    "train": 1200000,
+    "validation": 120000,
+    "test": 120000,
+    "extrapolation": 75000,
+    "structural_test": 75000,
+    "adversarial_test": 50000,
+    "error_correction": 50000
+  },
+  "seed": 20260922
+}

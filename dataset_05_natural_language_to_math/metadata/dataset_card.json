@@ -1,0 +1,52 @@
+{
+  "name": "Dataset 05 \u2014 Natural Language to Mathematics",
+  "version": "1.0.0",
+  "seed": 20260922,
+  "purpose": "Train models to map natural-language mathematical descriptions into formal mathematical representations and exact answers, while learning to detect missing information and ambiguity.",
+  "total_examples": 1450000,
+  "splits": {
+    "train": 1000000,
+    "validation": 100000,
+    "test": 100000,
+    "compositional_test": 75000,
+    "linguistic_test": 75000,
+    "adversarial_test": 50000,
+    "ambiguity_test": 50000
+  },
+  "design_principles": [
+    "semantic balance rather than surface-template balance",
+    "procedural generation with exact arithmetic",
+    "held-out linguistic and structural generalization",
+    "explicit underdetermination and ambiguity labels",
+    "no protected-attribute or stereotype-dependent problem content",
+    "no culturally specific assumptions required to solve examples",
+    "difficulty calibrated by reasoning depth, not by number size alone",
+    "machine-verifiable semantic metadata"
+  ],
+  "task_families": [
+    "algebra_linear",
+    "algebra_two_step",
+    "percentage_change",
+    "ratio",
+    "average",
+    "rate",
+    "unit_conversion",
+    "geometry",
+    "probability",
+    "combinations",
+    "sequence",
+    "word_arithmetic",
+    "multi_step",
+    "compositional",
+    "linguistic_variation",
+    "insufficient_information",
+    "ambiguity_detection",
+    "domain_reasoning",
+    "comparison"
+  ],
+  "reference_research": [
+    "DeepMind Mathematics Dataset (procedural generation and curriculum)",
+    "GSM8K (linguistically diverse word problems and verifier motivation)",
+    "SymPy documentation (exact symbolic parsing/solving and assumptions)"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "train": "1M diverse multi-step examples",
+  "validation": "100k held-out instances",
+  "test": "100k interpolation-style held-out instances",
+  "depth_extrapolation": "longer reasoning chains",
+  "concept_composition": "combinations of concepts not jointly emphasized in training",
+  "path_diversity": "alternate valid solution structures",
+  "error_correction": "deliberately incorrect solutions with localized error labels",
+  "insufficient_information": "problems where guessing is incorrect"
+}

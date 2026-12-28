@@ -1,0 +1,7 @@
+column,type,description
+id,string,unique row id; metadata only
+operand_a,numeric string,first operand or unary operand
+operator,symbol/string,"+, -, *, /, %, pow, sqrt, abs"
+operand_b,numeric string,second operand; blank for sqrt/abs
+expression,math string,canonical model-facing expression
+result,numeric string,exact expected answer

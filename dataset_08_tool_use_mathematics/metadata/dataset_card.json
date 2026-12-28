@@ -1,0 +1,32 @@
+{
+  "name": "Dataset 08 \u2014 Tool-Use Mathematics",
+  "version": "1.0.0",
+  "seed": 20260922,
+  "total_examples": 1375000,
+  "splits": {
+    "train": 1000000,
+    "validation": 100000,
+    "test": 100000,
+    "depth_generalization": 75000,
+    "tool_selection": 20000,
+    "tool_robustness": 20000,
+    "tool_abstention": 20000,
+    "cross_tool": 20000,
+    "tool_recovery": 20000
+  },
+  "objective": "Teach mathematical models when to use an external computation tool, which tool to choose, how to form arguments, how to interpret results, how to retry after failures, how to verify results, and when not to call a tool.",
+  "tools": [
+    "calculator",
+    "symbolic",
+    "unit_converter",
+    "python",
+    "verification"
+  ],
+  "research_basis": [
+    "Toolformer \u2014 tool selection, arguments, and incorporation of tool results",
+    "Program of Thoughts \u2014 separating reasoning from computation",
+    "DeepMind Mathematics Dataset \u2014 procedural mathematical generation and curriculum"
+  ],
+  "bias_policy": "Purely mathematical synthetic tasks; protected attributes, demographic claims, stereotypes, politics, and culture-dependent assumptions are excluded.",
+  "calibration_policy": "Include tool-required, tool-unnecessary, wrong-tool, malformed-call, misread-result, retry, cross-check, and abstention cases."
+}

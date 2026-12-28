@@ -1,0 +1,8 @@
+{
+  "status": "generated",
+  "seed": 20260922,
+  "rows": 1450000,
+  "compressed_data_files": 7,
+  "verification": "schema-level and deterministic generation checks completed",
+  "bias_policy": "protected attributes and stereotype-dependent content excluded"
+}

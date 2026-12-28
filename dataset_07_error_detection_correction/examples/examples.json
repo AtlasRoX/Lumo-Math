@@ -1,0 +1,118 @@
+[
+  {
+    "task": "algebra_error_detection",
+    "problem": "Solve 3x + 7 = 22.",
+    "steps": [
+      "3x + 7 = 22",
+      "3x = 29",
+      "x = 29 / 3"
+    ],
+    "step_labels": [
+      "correct",
+      "incorrect",
+      "incorrect"
+    ],
+    "final_status": "incorrect",
+    "correction": "Subtract 7 from both sides: 3x = 15, then x = 5.",
+    "error_type": "sign/transposition",
+    "difficulty": "medium",
+    "split": "train",
+    "semantic": {
+      "x": 5,
+      "a": 3,
+      "b": 7
+    },
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "percentage_verification",
+    "problem": "Increase 800 by 30%.",
+    "steps": [
+      "30% of 800 = 240.",
+      "800 + 240 = 1040."
+    ],
+    "step_labels": [
+      "correct",
+      "correct"
+    ],
+    "final_status": "correct",
+    "correction": "No correction needed.",
+    "error_type": "none",
+    "difficulty": "easy",
+    "split": "train",
+    "semantic": {
+      "base": 800,
+      "percent": 30
+    },
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "probability_error_detection",
+    "problem": "A box has 5 red and 4 blue balls. Two balls are drawn without replacement. What is P(red then blue)?",
+    "steps": [
+      "P(red first) = 5/9.",
+      "After one draw, the denominator remains 9.",
+      "Product = 5/9 \u00d7 4/9 = 20/81."
+    ],
+    "step_labels": [
+      "correct",
+      "incorrect",
+      "incorrect"
+    ],
+    "final_status": "incorrect",
+    "correction": "Without replacement, the second denominator is 8; the correct result is 5/18.",
+    "error_type": "conditional denominator",
+    "difficulty": "hard",
+    "split": "train",
+    "semantic": {
+      "red": 5,
+      "blue": 4
+    },
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "reasoning_validity",
+    "problem": "A rectangle has perimeter 20 units. What is its area?",
+    "steps": [
+      "Perimeter gives 2(l+w)=20.",
+      "Therefore l+w=10.",
+      "The area lw is not uniquely determined by l+w alone."
+    ],
+    "step_labels": [
+      "correct",
+      "correct",
+      "correct"
+    ],
+    "final_status": "underdetermined",
+    "correction": "State that the area cannot be uniquely determined without another constraint.",
+    "error_type": "insufficient-information",
+    "difficulty": "hard",
+    "split": "train",
+    "semantic": {},
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  }
+]

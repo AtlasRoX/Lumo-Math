@@ -1,0 +1,9 @@
+{
+  "seed": 20260922,
+  "python_random": "MT19937-compatible random.Random",
+  "serialization": "JSONL UTF-8 gzip",
+  "exact_arithmetic": "fractions.Fraction where applicable",
+  "answer_policy": "exact answer or explicit insufficiency/ambiguity",
+  "language": "English",
+  "protected_attribute_content": "excluded"
+}

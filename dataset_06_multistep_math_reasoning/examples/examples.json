@@ -1,0 +1,153 @@
+[
+  {
+    "task": "multi_step_algebra",
+    "problem": "Solve for x: 7x - 13 = -62",
+    "steps": [
+      "7x - 13 = -62",
+      "7x = -49",
+      "x = -7"
+    ],
+    "answer": "-7",
+    "semantic": {
+      "equation": "7*x+(-13)=-62",
+      "operation_count": 2
+    },
+    "difficulty": "medium",
+    "split": "train",
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "reasoning_mode": "single_path",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "multi_step_arithmetic",
+    "problem": "A person has 928 units, spends 259, then spends 131. How many units remain?",
+    "steps": [
+      "Start with 928.",
+      "After spending 259: 669.",
+      "After spending 131: 538."
+    ],
+    "answer": "538",
+    "semantic": {
+      "operations": [
+        "subtract",
+        "subtract"
+      ]
+    },
+    "difficulty": "medium",
+    "split": "train",
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "reasoning_mode": "single_path",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "multi_step_percentage",
+    "problem": "A quantity starts at 500. Increase it by 25%, then decrease the result by 5%. What is the final value?",
+    "steps": [
+      "Increase 500 by 25%: 625.",
+      "Decrease the result by 5%: 2375/4."
+    ],
+    "answer": "2375/4",
+    "semantic": {
+      "operations": [
+        "percent_increase",
+        "percent_decrease"
+      ]
+    },
+    "difficulty": "medium",
+    "split": "train",
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "reasoning_mode": "single_path",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "geometry_multi",
+    "problem": "A rectangle has width 28 and length 3. Find both its area and perimeter.",
+    "steps": [
+      "Area = 28\u00d73 = 84 square units.",
+      "Perimeter = 2(28+3) = 62 units."
+    ],
+    "answer": "area = 84 square units; perimeter = 62 units",
+    "semantic": {
+      "width": 28,
+      "length": 3
+    },
+    "difficulty": "medium",
+    "split": "train",
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "reasoning_mode": "single_path",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "probability_two_stage",
+    "problem": "A box has 3 red and 4 blue balls. Two balls are drawn without replacement. What is the probability of red first and blue second?",
+    "steps": [
+      "P(first red) = 3/7.",
+      "After a red is removed, 4 blue remain out of 6.",
+      "P(red then blue) = 3/7 \u00d7 4/6 = 2/7."
+    ],
+    "answer": "2/7",
+    "semantic": {
+      "red": 3,
+      "blue": 4,
+      "replacement": "without"
+    },
+    "difficulty": "medium",
+    "split": "train",
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "reasoning_mode": "single_path",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "system_equations",
+    "problem": "Solve the system 2x + 1y = 13 and x \u2212 y = -7.",
+    "steps": [
+      "From x\u2212y=-7, x = y+(-7).",
+      "Substitute into 2x+1y=13: 2(y+(-7))+1y=13.",
+      "Solve to get y = 9.",
+      "Then x = 2."
+    ],
+    "answer": "x = 2, y = 9",
+    "semantic": {
+      "solution": [
+        2,
+        9
+      ],
+      "equations": 2
+    },
+    "difficulty": "medium",
+    "split": "train",
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "reasoning_mode": "single_path",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  }
+]

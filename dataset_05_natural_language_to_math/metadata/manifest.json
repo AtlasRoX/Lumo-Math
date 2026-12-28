@@ -1,0 +1,70 @@
+{
+  "README.md": {
+    "bytes": 2128,
+    "sha256": "0ed02d42527c526f68692558cc8ee2214ddadeb9acbe18c3a964b7805d8feabb"
+  },
+  "metadata/dataset_card.json": {
+    "bytes": 1733,
+    "sha256": "bd1b36127ed6c32ceace822ae8e32255696b5bc14a0c536299e85c8e3dc289df"
+  },
+  "metadata/generation_config.json": {
+    "bytes": 318,
+    "sha256": "ff319749b29c94f66312344e48f9410af87c9a19c2baa93a2bd6f934b11e7b9f"
+  },
+  "metadata/split_policy.json": {
+    "bytes": 543,
+    "sha256": "3a51975847cbaa690d16a6bcaf012a3de40165f6de0f29740b2531a676b332ac"
+  },
+  "examples/examples.json": {
+    "bytes": 1709,
+    "sha256": "1ff2d8b5f96761c34334ea69409d1760a9b971c7ca0d8d200d29801af36c19e9"
+  },
+  "notebooks/dataset_05_colab.ipynb": {
+    "bytes": 739,
+    "sha256": "0c587eafe0e414e6a58a2ba1aa0e06e0a911598c548f0c24d92c5526029129d8"
+  },
+  "data/ambiguity_test.jsonl.gz": {
+    "bytes": 292402,
+    "sha256": "243985d5b5acd0c8d8ef1976fda90667672a818f97a443c92838a8792da2f82c"
+  },
+  "data/compositional_test.jsonl.gz": {
+    "bytes": 1320681,
+    "sha256": "899c5573ceb2015a4281c53951eda6ad8e6d24c6d1fd6aa7c7c05a1c3ca9a531"
+  },
+  "data/linguistic_test.jsonl.gz": {
+    "bytes": 1264892,
+    "sha256": "3f02fb5672a67074b709a64d1fae2eae364c3c2346bd78fa0279bab28e508499"
+  },
+  "data/adversarial_test.jsonl.gz": {
+    "bytes": 567389,
+    "sha256": "e5688c327bbd476ce181b57dd9e18490b21b4e1b7212a50372267cca63e64ac3"
+  },
+  "data/test.jsonl.gz": {
+    "bytes": 2795447,
+    "sha256": "d8bbfec294dc9608b7e0a45866d3ae8649a8e1ddb9cd11a4625120cf49b1aa42"
+  },
+  "data/validation.jsonl.gz": {
+    "bytes": 2822856,
+    "sha256": "b1909da78f7a519d1a25489be384d24866270cc78a5d59c776404e241ddef05e"
+  },
+  "data/train.jsonl.gz": {
+    "bytes": 27984089,
+    "sha256": "11ee0f03870df26dca71b2ca7f3631983ca24d725090b00154daa47c7ae234cf"
+  },
+  "audit/audit_dataset.py": {
+    "bytes": 434,
+    "sha256": "e8245d892f81eb062ade7e44c4d82c3cd14432b580f69e106b1c97678b6db162"
+  },
+  "verifier/verify_records.py": {
+    "bytes": 388,
+    "sha256": "132cc2d5f7a87bbc528169a29f2183e42de627db820c757e2ff679960c9c68e0"
+  },
+  "reports/generation_report.json": {
+    "bytes": 259,
+    "sha256": "b4aa19c191145bc36ba7ef67cc7f881365ee8938d55d5a0b7e1282326b5e32b6"
+  },
+  "generator/generate_dataset.py": {
+    "bytes": 206,
+    "sha256": "7595f039ac483c62752fdf9972b6519e0756b47523c365aa1f38dd39173f5667"
+  }
+}

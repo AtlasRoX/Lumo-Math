@@ -1,0 +1,40 @@
+{
+  "name": "Dataset 06 \u2014 Multi-Step Mathematical Problem Solving",
+  "version": "1.0.0",
+  "seed": 20260922,
+  "total_examples": 1500000,
+  "splits": {
+    "train": 1000000,
+    "validation": 100000,
+    "test": 100000,
+    "depth_extrapolation": 75000,
+    "concept_composition": 75000,
+    "path_diversity": 50000,
+    "error_correction": 50000,
+    "insufficient_information": 50000
+  },
+  "objective": "Train a model to solve multi-step mathematical problems with explicit state transitions, verification, error correction, and controlled abstention.",
+  "design": [
+    "multi-step depth",
+    "concept composition",
+    "multiple valid paths",
+    "step-level verification",
+    "error correction",
+    "insufficient-information detection",
+    "exact arithmetic",
+    "demographic-neutral synthetic content"
+  ],
+  "not_included": [
+    "protected attributes",
+    "stereotypes",
+    "political/social claims",
+    "culture-dependent assumptions",
+    "unverifiable human-authored solutions"
+  ],
+  "research_basis": [
+    "DeepMind Mathematics Dataset \u2014 procedural generation and interpolation/extrapolation",
+    "GSM8K \u2014 linguistically diverse multi-step word problems and verifier training",
+    "MATH \u2014 challenging problems with step-by-step solutions",
+    "OpenAI process supervision \u2014 step-level correctness rather than outcome-only supervision"
+  ]
+}

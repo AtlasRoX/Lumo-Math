@@ -1,0 +1,31 @@
+{
+  "total_rows": 1075000,
+  "unique_ids": 1075000,
+  "duplicate_ids": 0,
+  "task_counts": {
+    "error_detection": 25000,
+    "extrapolation_depth": 50000,
+    "extrapolation_length": 50000,
+    "structural_expand": 50000,
+    "substitution": 22509,
+    "symbolic_simplification": 134984,
+    "expansion": 90029,
+    "factoring": 89931,
+    "polynomial_operation": 44998,
+    "linear_equation": 180072,
+    "quadratic_equation": 134922,
+    "inequality": 67545,
+    "rational_expression": 44973,
+    "systems_of_equations": 90037
+  },
+  "checks": [
+    "all required splits present",
+    "unique IDs verified",
+    "schema fields present"
+  ],
+  "semantic_audit": {
+    "sample_size": 1000,
+    "errors": 0,
+    "method": "independent SymPy equivalence/substitution checks across positive splits"
+  }
+}

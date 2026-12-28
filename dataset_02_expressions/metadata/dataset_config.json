@@ -1,0 +1,49 @@
+{
+  "dataset_id": "dataset_02_expressions",
+  "name": "Dataset 02 – Mathematical Expressions",
+  "version": "1.0.0",
+  "purpose": "Train a math-focused language model to evaluate compositional mathematical expressions after Dataset 01 arithmetic primitives.",
+  "model_facing_task": "expression -> exact result",
+  "main_total_rows": 1000000,
+  "splits": {
+    "train": 750000,
+    "validation": 75000,
+    "test": 75000,
+    "extrapolation_length": 50000,
+    "extrapolation_depth": 50000
+  },
+  "diagnostic_total_rows": 65000,
+  "diagnostics": {
+    "precedence_pairs": 10000,
+    "equivalence_pairs": 10000,
+    "unary_edge_cases": 10000,
+    "magnitude_extrapolation": 25000,
+    "structural_composition": 10000
+  },
+  "operators": ["+", "-", "*", "/", "%", "^", "sqrt", "abs", "unary_negation"],
+  "numeric_domain": "integers plus finite decimal literals; exact rational evaluation internally",
+  "exactness": "Python Fraction / C++ rational arithmetic; no floating-point labels",
+  "main_expression_operation_ceiling": 8,
+  "main_ast_depth_ceiling": 6,
+  "length_extrapolation": {
+    "operation_count": [9, 16],
+    "ast_depth": [1, 6]
+  },
+  "depth_extrapolation": {
+    "operation_count": [8, 12],
+    "ast_depth": [7, 9]
+  },
+  "safety_constraints": {
+    "no_zero_division": true,
+    "modulo_requires_integer_operands": true,
+    "modulo_divisor_positive": true,
+    "sqrt_requires_perfect_rational_square": true,
+    "power_exponent_integer_and_bounded": true,
+    "zero_to_zero_excluded": true,
+    "result_absolute_value_max": 1000000000000,
+    "expression_length_max": 180
+  },
+  "generation_seed": 20260922,
+  "reproducibility": "Main data is procedurally generated with deterministic per-split seeds; diagnostics use a deterministic Python generator.",
+  "important_training_note": "Metadata columns are for auditing and stratified evaluation. For causal-language-model SFT, the canonical model-facing content is expression followed by result; do not feed audit metadata as tokens unless a later experiment explicitly requires it."
+}

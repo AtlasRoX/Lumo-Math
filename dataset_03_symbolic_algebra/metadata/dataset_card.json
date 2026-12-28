@@ -1,0 +1,56 @@
+{
+  "dataset_name": "Dataset 03 \u2013 Symbolic Algebra & Equation Solving",
+  "version": "1.0.0",
+  "seed": 20260922,
+  "core_rows": 1000000,
+  "total_rows": 1075000,
+  "splits": {
+    "train": 750000,
+    "validation": 75000,
+    "test": 75000,
+    "extrapolation_length": 50000,
+    "extrapolation_depth": 50000,
+    "structural_test": 50000,
+    "error_edge_test": 25000
+  },
+  "task_distribution": {
+    "symbolic_simplification": 150000,
+    "expansion": 100000,
+    "factoring": 100000,
+    "linear_equation": 200000,
+    "quadratic_equation": 150000,
+    "systems_of_equations": 100000,
+    "inequality": 75000,
+    "rational_expression": 50000,
+    "polynomial_operation": 50000,
+    "substitution": 25000
+  },
+  "training_trace_rate": 0.2,
+  "included": [
+    "symbolic simplification",
+    "expansion",
+    "factoring",
+    "linear equations",
+    "quadratic equations",
+    "linear systems",
+    "linear inequalities",
+    "rational expressions with domain restrictions",
+    "polynomial operations",
+    "substitution"
+  ],
+  "excluded": [
+    "calculus",
+    "trigonometry",
+    "logarithms",
+    "exponentials",
+    "complex analysis",
+    "word problems",
+    "formal proofs"
+  ],
+  "research_basis": [
+    "Saxton et al. 2019 Mathematics Dataset",
+    "SymPy 1.14 symbolic simplification and solving documentation",
+    "MATH benchmark",
+    "formal math datasets"
+  ]
+}

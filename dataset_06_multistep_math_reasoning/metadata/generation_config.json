@@ -1,0 +1,8 @@
+{
+  "seed": 20260922,
+  "serialization": "JSONL UTF-8 gzip",
+  "exact_arithmetic": "Python Fraction for rational quantities",
+  "split_policy": "all hard/generalization suites are isolated from ordinary training distribution",
+  "reasoning_policy": "structured state transitions; no claim that generated steps are hidden chain-of-thought",
+  "bias_policy": "no protected-attribute-dependent content"
+}

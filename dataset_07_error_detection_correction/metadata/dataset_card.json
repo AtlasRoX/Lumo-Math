@@ -1,0 +1,46 @@
+{
+  "name": "Dataset 07 \u2014 Mathematical Error Detection & Correction",
+  "version": "1.0.0",
+  "seed": 20260922,
+  "total_examples": 1400000,
+  "splits": {
+    "train": 900000,
+    "validation": 100000,
+    "test": 100000,
+    "depth_generalization": 75000,
+    "semantic_generalization": 75000,
+    "adversarial": 50000,
+    "first_error_localization": 50000,
+    "abstention": 50000
+  },
+  "objective": "Teach a model to distinguish correct and incorrect mathematical reasoning, localize the first invalid step, explain the error, repair the state, and abstain when the problem is underdetermined.",
+  "core_error_types": [
+    "arithmetic-local-error",
+    "sign/transposition",
+    "division",
+    "percentage arithmetic",
+    "ratio-role-confusion",
+    "conditional denominator",
+    "formula omission",
+    "conversion-factor",
+    "unsupported-conclusion",
+    "final-contradiction",
+    "insufficient-information"
+  ],
+  "calibration_features": [
+    "correct trajectories",
+    "incorrect trajectories",
+    "localized first-error labels",
+    "hard negatives",
+    "underdetermined cases",
+    "semantic paraphrase generalization",
+    "depth generalization"
+  ],
+  "bias_policy": "Mathematical content only; protected attributes, demographic claims, stereotypes and social/political assertions are excluded.",
+  "research_basis": [
+    "PRM800K / Let's Verify Step by Step",
+    "Math-Shepherd",
+    "GSM8K verifier methodology",
+    "MATH step-by-step evaluation"
+  ]
+}

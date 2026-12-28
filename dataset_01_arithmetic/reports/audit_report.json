@@ -1,0 +1,22 @@
+{
+  "total_rows": 700000,
+  "bad_rows": 0,
+  "duplicates": 0,
+  "cross_split_duplicates": 0,
+  "bad_examples": [],
+  "expected_sizes": {
+    "train": 500000,
+    "validation": 50000,
+    "test": 50000,
+    "extrapolation_range": 50000,
+    "extrapolation_length": 50000
+  },
+  "size_checks": {
+    "train": true,
+    "validation": true,
+    "test": true,
+    "extrapolation_range": true,
+    "extrapolation_length": true
+  },
+  "all_checks_pass": true
+}

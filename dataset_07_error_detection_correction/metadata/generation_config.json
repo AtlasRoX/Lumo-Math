@@ -1,0 +1,12 @@
+{
+  "seed": 20260922,
+  "format": "JSONL UTF-8 gzip",
+  "exact_arithmetic": "integers/Fraction",
+  "correctness_policy": "semantic state validation, not surface-form matching",
+  "label_policy": {
+    "correct": "step follows from prior state and problem",
+    "incorrect": "step contains the first invalid inference/calculation",
+    "underdetermined": "insufficient constraints; guessing is incorrect"
+  },
+  "important_warning": "Synthetic labels are deterministic and should be independently re-verified before training."
+}

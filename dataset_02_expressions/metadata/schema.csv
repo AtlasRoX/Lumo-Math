@@ -1,0 +1,22 @@
+field,required,model_facing,type,description
+id,yes,no,string,Unique row identifier within the package.
+expression,yes,yes,string,Canonical mathematical expression to evaluate.
+result,yes,yes,string,Human-readable exact result as integer, finite decimal, or reduced fraction.
+exact_result,yes,no,string,Canonical rational label numerator/denominator used for audit.
+difficulty,yes,no,categorical,L1–L5 difficulty based on operation count.
+operation_count,yes,no,integer,Number of mathematical operator nodes in the generation AST.
+ast_depth,yes,no,integer,AST operator depth; leaves have depth zero.
+max_operand_digits,yes,no,integer,Maximum count of numeric digits in any literal operand representation.
+has_parentheses,yes,no,boolean,Whether the expression contains grouping parentheses.
+parenthesis_depth,yes,no,integer,Maximum nesting depth of parentheses in the serialized expression.
+has_decimal,yes,no,boolean,Whether a decimal literal occurs.
+has_division,yes,no,boolean,Whether division occurs.
+has_modulo,yes,no,boolean,Whether modulo occurs.
+has_negative,yes,no,boolean,Whether a negative literal or explicit unary negation occurs.
+has_power,yes,no,boolean,Whether exponentiation occurs.
+has_sqrt,yes,no,boolean,Whether square root occurs.
+has_abs,yes,no,boolean,Whether absolute value occurs.
+precedence_sensitive,yes,no,boolean,Whether the expression contains mixed additive/multiplicative structure where grouping can affect evaluation order.
+primary_operation,yes,no,categorical,Root AST operator; diagnostic metadata may use the same field.
+generation_seed,yes,no,integer,Deterministic seed associated with the generated row.
+ast_hash,yes,no,string,Deterministic 64-bit FNV-1a fingerprint of the generation AST, represented as 16 hexadecimal characters.

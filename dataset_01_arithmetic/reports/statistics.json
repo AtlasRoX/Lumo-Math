@@ -1,0 +1,112 @@
+{
+  "train": {
+    "rows": 500000,
+    "operation_counts": {
+      "addition": 120000,
+      "subtraction": 120000,
+      "multiplication": 120000,
+      "division": 80000,
+      "power": 15000,
+      "sqrt": 10000,
+      "absolute_value": 10000,
+      "modulo": 25000
+    },
+    "difficulty_counts": {
+      "hard": 125000,
+      "medium": 175000,
+      "extreme": 75000,
+      "easy": 125000
+    },
+    "decimal_examples": 42157,
+    "signed_examples": 362424,
+    "max_numeric_digits": 24
+  },
+  "validation": {
+    "rows": 50000,
+    "operation_counts": {
+      "subtraction": 12000,
+      "multiplication": 12000,
+      "addition": 12000,
+      "modulo": 2500,
+      "division": 8000,
+      "sqrt": 1000,
+      "power": 1500,
+      "absolute_value": 1000
+    },
+    "difficulty_counts": {
+      "extreme": 7500,
+      "medium": 17500,
+      "hard": 12500,
+      "easy": 12500
+    },
+    "decimal_examples": 4121,
+    "signed_examples": 36104,
+    "max_numeric_digits": 24
+  },
+  "test": {
+    "rows": 50000,
+    "operation_counts": {
+      "addition": 12000,
+      "multiplication": 12000,
+      "subtraction": 12000,
+      "division": 8000,
+      "absolute_value": 1000,
+      "modulo": 2500,
+      "sqrt": 1000,
+      "power": 1500
+    },
+    "difficulty_counts": {
+      "extreme": 7500,
+      "medium": 17500,
+      "easy": 12500,
+      "hard": 12500
+    },
+    "decimal_examples": 4157,
+    "signed_examples": 36193,
+    "max_numeric_digits": 24
+  },
+  "extrapolation_range": {
+    "rows": 50000,
+    "operation_counts": {
+      "subtraction": 12000,
+      "addition": 12000,
+      "sqrt": 1000,
+      "multiplication": 12000,
+      "division": 8000,
+      "modulo": 2500,
+      "power": 1500,
+      "absolute_value": 1000
+    },
+    "difficulty_counts": {
+      "easy": 12500,
+      "hard": 12500,
+      "extreme": 7500,
+      "medium": 17500
+    },
+    "decimal_examples": 0,
+    "signed_examples": 37099,
+    "max_numeric_digits": 20
+  },
+  "extrapolation_length": {
+    "rows": 50000,
+    "operation_counts": {
+      "multiplication": 12000,
+      "addition": 12000,
+      "subtraction": 12000,
+      "division": 8000,
+      "absolute_value": 1000,
+      "modulo": 2500,
+      "sqrt": 1000,
+      "power": 1500
+    },
+    "difficulty_counts": {
+      "extreme": 7500,
+      "medium": 17500,
+      "easy": 12500,
+      "hard": 12500
+    },
+    "decimal_examples": 0,
+    "signed_examples": 37028,
+    "max_numeric_digits": 24
+  }
+}

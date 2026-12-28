@@ -1,0 +1,5 @@
+Dataset 02 generator/audit code
+
+Original code in this package was written for this dataset-generation project. You may use, modify, and redistribute the code for research and development.
+
+Third-party libraries/toolchains used at generation time may have their own licenses. This package itself does not bundle their source code.

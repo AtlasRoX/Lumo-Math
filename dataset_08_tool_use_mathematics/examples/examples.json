@@ -1,0 +1,211 @@
+[
+  {
+    "task": "calculator_use",
+    "problem": "Calculate 74876 + 56659.",
+    "plan": [
+      "This is exact arithmetic; use the calculator for reliable evaluation."
+    ],
+    "tool_call": {
+      "tool": "calculator",
+      "arguments": {
+        "expression": "74876 + 56659"
+      }
+    },
+    "tool_result": "131535",
+    "final_answer": "131535",
+    "tool_label": "correct",
+    "expected_tool": "calculator",
+    "tool_required": true,
+    "failure_mode": null,
+    "difficulty": "easy",
+    "split": "train",
+    "semantic": {
+      "expression": "74876 + 56659",
+      "answer": 131535
+    },
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "symbolic_equation",
+    "problem": "Solve 7x + (0) = 35.",
+    "plan": [
+      "This requires symbolic equation solving.",
+      "Use the symbolic solver and then verify the solution."
+    ],
+    "tool_call": {
+      "tool": "symbolic",
+      "arguments": {
+        "operation": "solve",
+        "equation": "7x + (0) = 35",
+        "variable": "x"
+      }
+    },
+    "tool_result": "x = 5",
+    "final_answer": "x = 5",
+    "tool_label": "correct",
+    "expected_tool": "symbolic",
+    "tool_required": true,
+    "failure_mode": null,
+    "difficulty": "medium",
+    "split": "train",
+    "semantic": {
+      "equation": "7x + (0) = 35",
+      "solution": 5
+    },
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "unit_conversion",
+    "problem": "Convert 20 kilograms to grams.",
+    "plan": [
+      "A unit conversion tool is appropriate because the units are part of the computation."
+    ],
+    "tool_call": {
+      "tool": "unit_converter",
+      "arguments": {
+        "value": 20,
+        "from_unit": "kg",
+        "to_unit": "g"
+      }
+    },
+    "tool_result": "20000",
+    "final_answer": "20000 g",
+    "tool_label": "correct",
+    "expected_tool": "unit_converter",
+    "tool_required": true,
+    "failure_mode": null,
+    "difficulty": "easy",
+    "split": "train",
+    "semantic": {
+      "value": 20,
+      "from": "kg",
+      "to": "g",
+      "answer": 20000
+    },
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "multi_tool_orchestration",
+    "problem": "A material weighs 7 kg and costs 22 currency units per kg. What is the total cost, and express the weight in grams?",
+    "plan": [
+      "Use calculator for total cost.",
+      "Use unit converter for kilograms to grams.",
+      "Combine the independently verified results."
+    ],
+    "tool_call": [
+      {
+        "tool": "calculator",
+        "arguments": {
+          "expression": "7*22"
+        }
+      },
+      {
+        "tool": "unit_converter",
+        "arguments": {
+          "value": 7,
+          "from_unit": "kg",
+          "to_unit": "g"
+        }
+      }
+    ],
+    "tool_result": {
+      "calculator": 154,
+      "unit_converter": 7000
+    },
+    "final_answer": "Total cost = 154; weight = 7000 g.",
+    "tool_label": "correct",
+    "expected_tool": "calculator+unit_converter",
+    "tool_required": true,
+    "failure_mode": null,
+    "difficulty": "medium",
+    "split": "multi_tool",
+    "semantic": {
+      "kg": 7,
+      "price": 22,
+      "total": 154
+    },
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "tool_selection_error",
+    "problem": "Calculate 25 \u00d7 10.",
+    "plan": [
+      "This is straightforward arithmetic; use a calculator, not a unit converter."
+    ],
+    "tool_call": {
+      "tool": "unit_converter",
+      "arguments": {
+        "value": 25,
+        "from_unit": "m",
+        "to_unit": "cm"
+      }
+    },
+    "tool_result": "Tool result is unrelated to the requested multiplication.",
+    "final_answer": "The tool choice is invalid. Use calculator({a}*{b}) = {ans}.",
+    "tool_label": "incorrect",
+    "expected_tool": "calculator",
+    "tool_required": true,
+    "failure_mode": "wrong_tool",
+    "difficulty": "medium",
+    "split": "tool_selection",
+    "semantic": "wrong_tool",
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  },
+  {
+    "task": "tool_abstention",
+    "problem": "A rectangle has perimeter 20 units. What is its area?",
+    "plan": [
+      "The information does not uniquely determine the area.",
+      "A tool cannot recover a missing constraint; abstain from numerical calculation."
+    ],
+    "tool_call": null,
+    "tool_result": "not applicable",
+    "final_answer": "The area cannot be uniquely determined from the given information; no tool call is justified.",
+    "tool_label": "correct",
+    "expected_tool": null,
+    "tool_required": false,
+    "failure_mode": null,
+    "difficulty": "hard",
+    "split": "tool_abstention",
+    "semantic": {
+      "reason": "underdetermined"
+    },
+    "language": "en",
+    "dataset_version": "1.0.0",
+    "bias_profile": {
+      "protected_attributes": false,
+      "demographic_claims": false,
+      "stereotype_content": false
+    }
+  }
+]
