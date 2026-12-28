@@ -1,0 +1,170 @@
+{
+  "dataset": "D18_Autonomous_Mathematical_Research",
+  "version": "1.0.0",
+  "seed": 180018,
+  "records": 4350000,
+  "chunk_size": 200000,
+  "splits": {
+    "train": 1200000,
+    "validation": 150000,
+    "test": 150000,
+    "research_trajectories": 500000,
+    "conjecture_refinement": 300000,
+    "counterexample": 300000,
+    "lemma_discovery": 250000,
+    "proof_disproof_search": 350000,
+    "tool_experiments": 250000,
+    "formalization": 150000,
+    "peer_review": 200000,
+    "novelty_reasoning": 100000,
+    "open_problems": 100000,
+    "research_writing": 100000,
+    "calibration": 100000,
+    "adversarial": 150000
+  },
+  "files": [
+    {
+      "path": "data/chunks/adversarial/part-0000.jsonl.zst",
+      "bytes": 1222284,
+      "sha256": "71e9d7ab121f89327f6297cbb33719c5df81477514259f1a1f909e9a96e9113f"
+    },
+    {
+      "path": "data/chunks/calibration/part-0000.jsonl.zst",
+      "bytes": 807683,
+      "sha256": "b1b0276faa175cb34036935e691975b8c3bd0a67ab70264cc452a3fa958caa38"
+    },
+    {
+      "path": "data/chunks/conjecture_refinement/part-0000.jsonl.zst",
+      "bytes": 2106844,
+      "sha256": "bf158752000a63754e70b110c98a9c5aac4d509d29e766caf4932a3367720d57"
+    },
+    {
+      "path": "data/chunks/conjecture_refinement/part-0001.jsonl.zst",
+      "bytes": 1061171,
+      "sha256": "8f4cb14191a7fa8a3555e88a2c5d9132845a8d1e543cb23d0dd21548facf765d"
+    },
+    {
+      "path": "data/chunks/counterexample/part-0000.jsonl.zst",
+      "bytes": 1683313,
+      "sha256": "2b85e897e7cbcaa711faf75bef0e2b462d627d065d5992779569c6ae57ac76b1"
+    },
+    {
+      "path": "data/chunks/counterexample/part-0001.jsonl.zst",
+      "bytes": 850931,
+      "sha256": "978d5734cd9293c9e402d2d71acc3c7731a49bbd46e4325c0dadb98f358eb3b9"
+    },
+    {
+      "path": "data/chunks/formalization/part-0000.jsonl.zst",
+      "bytes": 1429159,
+      "sha256": "b68c69f9d56032c63a4782cf8da4e874f08c5d1aed518a106c9b5c1c29cadeb4"
+    },
+    {
+      "path": "data/chunks/lemma_discovery/part-0000.jsonl.zst",
+      "bytes": 1634401,
+      "sha256": "acd3ac4b1535a5d2ef5c078b57de94a94e4a80c618ed4402259c004ecf392e30"
+    },
+    {
+      "path": "data/chunks/lemma_discovery/part-0001.jsonl.zst",
+      "bytes": 409299,
+      "sha256": "36d1801cdcd9ca69a40983d297f7ed665992d66d36e67f544dcfe9b848417d71"
+    },
+    {
+      "path": "data/chunks/novelty_reasoning/part-0000.jsonl.zst",
+      "bytes": 1344489,
+      "sha256": "2d9272c74a10b30b90f1d9cac8b9305da223e38ad01488608ab8c48ebf3d79e4"
+    },
+    {
+      "path": "data/chunks/open_problems/part-0000.jsonl.zst",
+      "bytes": 1087052,
+      "sha256": "77ffdd528cf953772af9819a6a3b1d7f7a69d7c81e652d77480a6cf37f11d7e5"
+    },
+    {
+      "path": "data/chunks/peer_review/part-0000.jsonl.zst",
+      "bytes": 1611629,
+      "sha256": "74445b0309c4e1cfe03f5b0799c750fbe48af13a5f1f8a0f0f15e1f9fa7741e1"
+    },
+    {
+      "path": "data/chunks/proof_disproof_search/part-0000.jsonl.zst",
+      "bytes": 1764348,
+      "sha256": "808080fbf8afb501602d7204c5713bf25710fcd3c4e7a066b06aaf1c342da85d"
+    },
+    {
+      "path": "data/chunks/proof_disproof_search/part-0001.jsonl.zst",
+      "bytes": 1313124,
+      "sha256": "0dae611af903e33521e278e4416ce4f5f20b9c62f4e04910a3058c3797c2b03c"
+    },
+    {
+      "path": "data/chunks/research_trajectories/part-0000.jsonl.zst",
+      "bytes": 1971330,
+      "sha256": "bf873a47f87aa0eec0a77e94c739c2217e10fea88deabc170231da7d18c4de9c"
+    },
+    {
+      "path": "data/chunks/research_trajectories/part-0001.jsonl.zst",
+      "bytes": 1966831,
+      "sha256": "dd1352c2b85037eb71e22a60581f8b0f26c381624646b6925479e97bb0f7dea7"
+    },
+    {
+      "path": "data/chunks/research_trajectories/part-0002.jsonl.zst",
+      "bytes": 981596,
+      "sha256": "8cbee5a469c6861404b9696dd606045c232e7e45d875a71b6c7c91e98cc5801a"
+    },
+    {
+      "path": "data/chunks/research_writing/part-0000.jsonl.zst",
+      "bytes": 955031,
+      "sha256": "89ac3236a072015a6d03409920ec81012f83816ef4c29f763e1cc547fac66bbc"
+    },
+    {
+      "path": "data/chunks/test/part-0000.jsonl.zst",
+      "bytes": 4025515,
+      "sha256": "27ae86bd3d9b2a8d48541bc1845400c0ac92ebeebc66a6ae3c3f6775ebf62b39"
+    },
+    {
+      "path": "data/chunks/tool_experiments/part-0000.jsonl.zst",
+      "bytes": 1637709,
+      "sha256": "6badfa92f9425e5c274608547f31139846c37b263457778c881a5ac7f9b06f1b"
+    },
+    {
+      "path": "data/chunks/tool_experiments/part-0001.jsonl.zst",
+      "bytes": 415544,
+      "sha256": "5ba13109371cf621757bceddbe84ae4ccb76115779474106167507fa43b9c03f"
+    },
+    {
+      "path": "data/chunks/train/part-0000.jsonl.zst",
+      "bytes": 5367281,
+      "sha256": "6194031252ffe1e1c3268e2da962c2aa340fe6c0238303e2e74bc0e97bddea41"
+    },
+    {
+      "path": "data/chunks/train/part-0001.jsonl.zst",
+      "bytes": 5357563,
+      "sha256": "f1384d647ee36ec4ac599239f993db526ae2c9f4cbd24d896e89ad7c9479ba74"
+    },
+    {
+      "path": "data/chunks/train/part-0002.jsonl.zst",
+      "bytes": 5367653,
+      "sha256": "0747270c09ec9fb57f0c69c18e1fb4d422ac977f107db08d44a3d80539865cbc"
+    },
+    {
+      "path": "data/chunks/train/part-0003.jsonl.zst",
+      "bytes": 5356704,
+      "sha256": "add2f67983def20a8e9b3616cbacee9c69c379cacbc2050119b6f03efc86e8b6"
+    },
+    {
+      "path": "data/chunks/train/part-0004.jsonl.zst",
+      "bytes": 5366811,
+      "sha256": "611c75b264979f6b6b1cf9b1371b63551c0664e2780ab1c9f99d483bf3b5f402"
+    },
+    {
+      "path": "data/chunks/train/part-0005.jsonl.zst",
+      "bytes": 5362082,
+      "sha256": "2e1f85d0371131857170e62b0f43b1200f181631987b3f78deb24a1716a86a99"
+    },
+    {
+      "path": "data/chunks/validation/part-0000.jsonl.zst",
+      "bytes": 1215218,
+      "sha256": "e2f1322cbe64f5502851256378d5b45d29f5ab13eed0604661f5c543635a7852"
+    }
+  ],
+  "evaluation_records": 2000,
+  "generator": "deterministic procedural synthesis with exact/rule-verified mathematical ground truth",
+  "blanket_compiler_verification": false
+}

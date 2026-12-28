@@ -1,0 +1,24 @@
+{
+  "name": "D17 Advanced Research Mathematical + Physics Reasoning",
+  "version": "1.0.0",
+  "total_records": 3450000,
+  "split_counts": {
+    "train": 2000000,
+    "validation": 250000,
+    "test": 250000,
+    "math_depth": 200000,
+    "physics_depth": 200000,
+    "research_style": 200000,
+    "cross_domain": 100000,
+    "adversarial": 75000,
+    "error_repair": 75000,
+    "calibration": 50000,
+    "latex_stress": 50000
+  },
+  "domain_balance": "50% mathematics / 50% physics",
+  "latex_first_class": true,
+  "format": "JSONL in independently checksummed Zstandard chunks",
+  "research_informed": true,
+  "synthetic": true,
+  "claim_boundary": "Synthetic research-informed data; not verbatim published problems and not claimed literally perfect, human-authored, or bias-free."
+}

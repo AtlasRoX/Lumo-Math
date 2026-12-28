@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "train": 1200000,
+    "validation": 150000,
+    "test": 150000,
+    "math_depth": 100000,
+    "physics_depth": 100000,
+    "cross_domain": 100000,
+    "adversarial_assumptions": 50000,
+    "error_repair": 50000,
+    "calibration": 50000,
+    "latex_stress": 50000
+  },
+  "math_physics_balance": "1,000,000 each",
+  "held_out": [
+    "math_depth",
+    "physics_depth",
+    "cross_domain",
+    "adversarial_assumptions",
+    "error_repair",
+    "calibration",
+    "latex_stress"
+  ],
+  "warning": "Random-only evaluation is insufficient for measuring structural reasoning generalization."
+}

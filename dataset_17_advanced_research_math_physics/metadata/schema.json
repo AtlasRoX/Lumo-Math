@@ -1,0 +1,19 @@
+{
+  "required": [
+    "id",
+    "task",
+    "split",
+    "domain",
+    "family",
+    "difficulty",
+    "input",
+    "reasoning",
+    "verification",
+    "quality",
+    "generator_meta"
+  ],
+  "latex_required": [
+    "input.latex",
+    "reasoning.latex_solution"
+  ]
+}

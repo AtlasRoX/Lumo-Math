@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "expected_record_counts": {
+    "train": 1200000,
+    "validation": 150000,
+    "test": 150000,
+    "research_trajectories": 500000,
+    "conjecture_refinement": 300000,
+    "counterexample": 300000,
+    "lemma_discovery": 250000,
+    "proof_disproof_search": 350000,
+    "tool_experiments": 250000,
+    "formalization": 150000,
+    "peer_review": 200000,
+    "novelty_reasoning": 100000,
+    "open_problems": 100000,
+    "research_writing": 100000,
+    "calibration": 100000,
+    "adversarial": 150000
+  },
+  "chunk_integrity": "zstd_test_all_passed",
+  "chunks": 28,
+  "sampled_first_records": 28,
+  "errors": []
+}

@@ -1,0 +1,14 @@
+{
+  "Nature_2026_AlphaProof": "formal RL, search, auto-formalized curricula and test-time variants",
+  "MA-ProofBench_2026": "advanced analysis and PhD-qualifying proof depth",
+  "LiveMathematicianBench_2026": "research-level theorem reasoning and contamination resistance",
+  "MathArena_2026": "research-level mathematics and formal proofs",
+  "Berkeley_2025_Advanced_Math": "PhD-level proof difficulty",
+  "UGPhysics_2025": "broad physics reasoning",
+  "PhysicsArena_2025": "variable identification, physical-process formulation, derivation",
+  "PhysGym_NeurIPS_2025": "executable physics reasoning, equations, variables and units",
+  "CritPt_2026": "research-level physics tasks from active researchers",
+  "Tree_of_Thoughts_2023": "branching search, lookahead, backtracking",
+  "DeepSeekMath_V2_2025": "self-verification and verifier-driven generation",
+  "TheoremQA_2023": "theorem selection/application"
+}

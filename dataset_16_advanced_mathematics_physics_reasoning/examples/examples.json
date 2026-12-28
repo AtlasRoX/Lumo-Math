@@ -1,0 +1,222 @@
+[
+  {
+    "id": "D16-math-math_depth-00000000",
+    "task": "advanced_mathematics_physics_reasoning",
+    "domain": "math",
+    "skill": "quadratic_discriminant",
+    "split": "math_depth",
+    "difficulty": "research_style",
+    "input": {
+      "natural_language": "Solve x^2 -8x +7=0 and give both roots.",
+      "latex": "x^2-8x+7=0",
+      "representation": "natural_language_plus_latex"
+    },
+    "reasoning": {
+      "problem_parse": [
+        "identify_givens",
+        "identify_unknowns",
+        "identify_constraints"
+      ],
+      "principle_selection": [
+        "quadratic_discriminant"
+      ],
+      "assumptions": [
+        "Preserve stated domains and algebraic constraints.",
+        "Do not cancel factors without checking they are nonzero."
+      ],
+      "derivation_steps": [
+        "Identify a=1,b=-8,c=7.",
+        "\\Delta=b^2-4ac=36.",
+        "x=(-b\\pm\\sqrt{\\Delta})/(2a)=1,7."
+      ],
+      "alternative_check": "perform_an_independent_route_or_limit_check",
+      "conclusion": "[1, 7]"
+    },
+    "verification": {
+      "gold_answer": "[1, 7]",
+      "checks": [
+        "symbolic_or_exact_recomputation",
+        "domain_check",
+        "independent_rederivation"
+      ],
+      "status": "procedurally_verified"
+    },
+    "latex": {
+      "problem": "x^2-8x+7=0",
+      "solution": "\\begin{aligned}Identify a=1,b=-8,c=7.\\\\\\Delta=b^2-4ac=36.\\\\x=(-b\\pm\\sqrt{\\Delta})/(2a)=1,7.\\end{aligned}",
+      "first_class": true
+    },
+    "quality": {
+      "synthetic": true,
+      "bias_profile": "neutral_scientific_domain",
+      "protected_attributes": false,
+      "political_content": false,
+      "culture_dependent_assumptions": false
+    }
+  },
+  {
+    "id": "D16-math-math_depth-00000001",
+    "task": "advanced_mathematics_physics_reasoning",
+    "domain": "math",
+    "skill": "linear_systems",
+    "split": "math_depth",
+    "difficulty": "research_style",
+    "input": {
+      "natural_language": "Solve the linear system 38u+2v=86 and 3u+15v=81.",
+      "latex": "\\begin{cases}38u+2v=86\\\\3u+15v=81\\end{cases}",
+      "representation": "natural_language_plus_latex"
+    },
+    "reasoning": {
+      "problem_parse": [
+        "identify_givens",
+        "identify_unknowns",
+        "identify_constraints"
+      ],
+      "principle_selection": [
+        "linear_systems"
+      ],
+      "assumptions": [
+        "Preserve stated domains and algebraic constraints.",
+        "Do not cancel factors without checking they are nonzero."
+      ],
+      "derivation_steps": [
+        "D=(38)(15)-(2)(3)=564\\ne0.",
+        "Eliminate v to obtain u=2.",
+        "Back-substitute: v=5."
+      ],
+      "alternative_check": "perform_an_independent_route_or_limit_check",
+      "conclusion": "[2, 5]"
+    },
+    "verification": {
+      "gold_answer": "[2, 5]",
+      "checks": [
+        "symbolic_or_exact_recomputation",
+        "domain_check",
+        "independent_rederivation"
+      ],
+      "status": "procedurally_verified"
+    },
+    "latex": {
+      "problem": "\\begin{cases}38u+2v=86\\\\3u+15v=81\\end{cases}",
+      "solution": "\\begin{aligned}D=(38)(15)-(2)(3)=564\\ne0.\\\\Eliminate v to obtain u=2.\\\\Back-substitute: v=5.\\end{aligned}",
+      "first_class": true
+    },
+    "quality": {
+      "synthetic": true,
+      "bias_profile": "neutral_scientific_domain",
+      "protected_attributes": false,
+      "political_content": false,
+      "culture_dependent_assumptions": false
+    }
+  },
+  {
+    "id": "D16-physics-physics_depth-00000000",
+    "task": "advanced_mathematics_physics_reasoning",
+    "domain": "physics",
+    "skill": "energy_conservation",
+    "split": "physics_depth",
+    "difficulty": "research_style",
+    "input": {
+      "natural_language": "A body is dropped from rest through height 6 m. Neglect drag. Determine the speed just before impact.",
+      "latex": "v_0=0,\\quad h=6\\,\\mathrm{m},\\quad g=10\\,\\mathrm{m/s^2}",
+      "representation": "natural_language_plus_latex"
+    },
+    "reasoning": {
+      "problem_parse": [
+        "identify_givens",
+        "identify_unknowns",
+        "identify_constraints"
+      ],
+      "principle_selection": [
+        "energy_conservation"
+      ],
+      "assumptions": [
+        "Use only stated idealizations and reference frames.",
+        "Check SI dimensions before accepting the numerical result."
+      ],
+      "derivation_steps": [
+        "Choose the ground as zero potential energy.",
+        "Energy conservation: mgh=\\tfrac12mv^2.",
+        "v=\\sqrt{2gh}=\\sqrt{2(10)(6)}=10.9545\\,\\mathrm{m/s}."
+      ],
+      "alternative_check": "perform_an_independent_route_or_limit_check",
+      "conclusion": "10.954451150103322"
+    },
+    "verification": {
+      "gold_answer": "10.954451150103322",
+      "checks": [
+        "dimensional_consistency",
+        "limiting_case_or_sign_check",
+        "independent_recomputation"
+      ],
+      "status": "procedurally_verified"
+    },
+    "latex": {
+      "problem": "v_0=0,\\quad h=6\\,\\mathrm{m},\\quad g=10\\,\\mathrm{m/s^2}",
+      "solution": "\\begin{aligned}Choose the ground as zero potential energy.\\\\Energy conservation: mgh=\\tfrac12mv^2.\\\\v=\\sqrt{2gh}=\\sqrt{2(10)(6)}=10.9545\\,\\mathrm{m/s}.\\end{aligned}",
+      "first_class": true
+    },
+    "quality": {
+      "synthetic": true,
+      "bias_profile": "neutral_scientific_domain",
+      "protected_attributes": false,
+      "political_content": false,
+      "culture_dependent_assumptions": false
+    }
+  },
+  {
+    "id": "D16-physics-physics_depth-00000001",
+    "task": "advanced_mathematics_physics_reasoning",
+    "domain": "physics",
+    "skill": "force_balance_friction",
+    "split": "physics_depth",
+    "difficulty": "research_style",
+    "input": {
+      "natural_language": "A block slides down a rough incline at 60\u00b0 with kinetic friction coefficient \u03bc=0.2. Find the acceleration along the incline, taking down-slope as positive.",
+      "latex": "a=g(\\sin\\theta-\\mu_k\\cos\\theta),\\quad \\theta=60^\\circ,\\ \\mu_k=1/5",
+      "representation": "natural_language_plus_latex"
+    },
+    "reasoning": {
+      "problem_parse": [
+        "identify_givens",
+        "identify_unknowns",
+        "identify_constraints"
+      ],
+      "principle_selection": [
+        "force_balance_friction"
+      ],
+      "assumptions": [
+        "Use only stated idealizations and reference frames.",
+        "Check SI dimensions before accepting the numerical result."
+      ],
+      "derivation_steps": [
+        "Resolve forces parallel to the plane.",
+        "mg sin\u03b8 acts downhill; friction \u03bc_k mg cos\u03b8 acts uphill.",
+        "a=g(\\sin\\theta-\\mu_k\\cos\\theta)=7.66025\\,\\mathrm{m/s^2}."
+      ],
+      "alternative_check": "perform_an_independent_route_or_limit_check",
+      "conclusion": "7.660254037844386"
+    },
+    "verification": {
+      "gold_answer": "7.660254037844386",
+      "checks": [
+        "dimensional_consistency",
+        "limiting_case_or_sign_check",
+        "independent_recomputation"
+      ],
+      "status": "procedurally_verified"
+    },
+    "latex": {
+      "problem": "a=g(\\sin\\theta-\\mu_k\\cos\\theta),\\quad \\theta=60^\\circ,\\ \\mu_k=1/5",
+      "solution": "\\begin{aligned}Resolve forces parallel to the plane.\\\\mg sin\u03b8 acts downhill; friction \u03bc_k mg cos\u03b8 acts uphill.\\\\a=g(\\sin\\theta-\\mu_k\\cos\\theta)=7.66025\\,\\mathrm{m/s^2}.\\end{aligned}",
+      "first_class": true
+    },
+    "quality": {
+      "synthetic": true,
+      "bias_profile": "neutral_scientific_domain",
+      "protected_attributes": false,
+      "political_content": false,
+      "culture_dependent_assumptions": false
+    }
+  }
+]

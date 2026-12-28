@@ -1,0 +1,26 @@
+{
+  "fields": [
+    "problem_id",
+    "split",
+    "reasoning_family",
+    "difficulty_level",
+    "task_type",
+    "prompt",
+    "latex_input",
+    "state_sequence",
+    "action_sequence",
+    "gold_answer",
+    "candidate_answer",
+    "candidate_path_status",
+    "first_error_index",
+    "error_type",
+    "failed_step",
+    "repair",
+    "search_trace",
+    "verification",
+    "preference",
+    "reward",
+    "calibration",
+    "tags"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "required": [
+    "id",
+    "task",
+    "domain",
+    "skill",
+    "split",
+    "difficulty",
+    "input",
+    "reasoning",
+    "verification",
+    "latex",
+    "quality"
+  ],
+  "latex_required": [
+    "input.latex",
+    "latex.problem",
+    "latex.solution"
+  ],
+  "reasoning_required": [
+    "problem_parse",
+    "principle_selection",
+    "assumptions",
+    "derivation_steps",
+    "alternative_check",
+    "conclusion"
+  ]
+}

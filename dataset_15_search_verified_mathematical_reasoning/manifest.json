@@ -1,0 +1,20 @@
+{
+  "dataset_name": "D15 - Search-Verified Mathematical Reasoning + Native LaTeX I/O",
+  "version": "1.0.0-reconstructed",
+  "total_records": 2000000,
+  "splits": {
+    "train": 1200000,
+    "validation": 150000,
+    "test": 150000,
+    "structural_generalization": 100000,
+    "adversarial_search": 100000,
+    "backtracking_recovery": 100000,
+    "verifier_training": 75000,
+    "calibration": 50000,
+    "concept_composition": 50000,
+    "error_repair": 25000
+  },
+  "reasoning_families": 29,
+  "difficulty_levels": 10,
+  "format": "JSONL.gz inside ZIP"
+}

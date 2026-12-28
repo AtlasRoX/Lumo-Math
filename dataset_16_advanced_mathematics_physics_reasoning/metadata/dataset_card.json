@@ -1,0 +1,21 @@
+{
+  "name": "D16 Advanced Mathematics + Physics Reasoning + Native LaTeX I/O",
+  "version": "1.0.0",
+  "total_records": 2000000,
+  "math_records": 1000000,
+  "physics_records": 1000000,
+  "seed": 20260922,
+  "latex_first_class": true,
+  "reasoning_objective": [
+    "problem modeling",
+    "principle selection",
+    "assumption management",
+    "symbolic derivation",
+    "dimensional checks",
+    "limiting-case checks",
+    "independent rederivation",
+    "error repair",
+    "calibration"
+  ],
+  "limitation": "Synthetic data cannot honestly guarantee literal perfection or zero bias."
+}

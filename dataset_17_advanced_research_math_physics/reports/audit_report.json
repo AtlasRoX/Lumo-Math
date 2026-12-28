@@ -1,0 +1,22 @@
+{
+  "total_records": 3450000,
+  "split_counts": {
+    "train": 2000000,
+    "validation": 250000,
+    "test": 250000,
+    "math_depth": 200000,
+    "physics_depth": 200000,
+    "research_style": 200000,
+    "cross_domain": 100000,
+    "adversarial": 75000,
+    "error_repair": 75000,
+    "calibration": 50000,
+    "latex_stress": 50000
+  },
+  "chunks": 37,
+  "zstd_integrity_failures": 0,
+  "exact_chunk_counts_verified": true,
+  "representative_schema_latex_samples_verified": true,
+  "full_semantic_math_review": false,
+  "status": "PASS_WITH_SCOPE_NOTE"
+}

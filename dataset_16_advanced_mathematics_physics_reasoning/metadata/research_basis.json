@@ -1,0 +1,11 @@
+{
+  "OlymMATH_2026": "Hard expert-verified mathematics; dual natural-language and formal-verification paradigms; reports heuristic guessing and contamination concerns.",
+  "MA-ProofBench_2026": "Advanced mathematical analysis formalization, including measure/integration, complex analysis and functional analysis; highlights formalization gaps.",
+  "PHYSICS_2025": "University physics benchmark requiring advanced domain knowledge and mathematical reasoning.",
+  "UGPhysics_2025": "Broad undergraduate physics reasoning across 13 subjects with explicit reasoning skills and leakage screening.",
+  "PhysicsArena_2025": "Variable identification, physical-process formulation and solution derivation are distinct stages.",
+  "FormulaReasoning_2026": "Physics formula-based numerical reasoning with explicit formula structures, parameters, symbols and units.",
+  "SciBench": "College-level scientific problem solving beyond elementary algebra.",
+  "DeepSeekMathV2_2025": "Verifier-centric and self-verification approach to mathematical reasoning.",
+  "AlphaProof_AlphaGeometry": "Search, symbolic deduction, formal checking and reinforcement on verified results."
+}

@@ -1,0 +1,19 @@
+{
+  "random_only_evaluation_prohibited": true,
+  "held_out": [
+    "math_depth",
+    "physics_depth",
+    "research_style",
+    "cross_domain",
+    "adversarial",
+    "error_repair",
+    "calibration",
+    "latex_stress"
+  ],
+  "anti_contamination": [
+    "procedural generation",
+    "no verbatim source text",
+    "family-aware parameterization",
+    "structural holdouts"
+  ]
+}

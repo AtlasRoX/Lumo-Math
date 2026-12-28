@@ -1,0 +1,61 @@
+{
+  "total_records": 2000000,
+  "exact_split_counts": {
+    "train": 1200000,
+    "validation": 150000,
+    "test": 150000,
+    "math_depth": 100000,
+    "physics_depth": 100000,
+    "cross_domain": 100000,
+    "adversarial_assumptions": 50000,
+    "error_repair": 50000,
+    "calibration": 50000,
+    "latex_stress": 50000
+  },
+  "spot_integrity_checks": {
+    "train": {
+      "checked": 3,
+      "errors": 0
+    },
+    "validation": {
+      "checked": 3,
+      "errors": 0
+    },
+    "test": {
+      "checked": 3,
+      "errors": 0
+    },
+    "math_depth": {
+      "checked": 3,
+      "errors": 0
+    },
+    "physics_depth": {
+      "checked": 3,
+      "errors": 0
+    },
+    "cross_domain": {
+      "checked": 3,
+      "errors": 0
+    },
+    "adversarial_assumptions": {
+      "checked": 3,
+      "errors": 0
+    },
+    "error_repair": {
+      "checked": 3,
+      "errors": 0
+    },
+    "calibration": {
+      "checked": 3,
+      "errors": 0
+    },
+    "latex_stress": {
+      "checked": 3,
+      "errors": 0
+    }
+  },
+  "generation": "deterministic procedural",
+  "latex_corrections": "completed and rechecked",
+  "status": "FINAL_RELEASE",
+  "literal_perfection_claim": false
+}
